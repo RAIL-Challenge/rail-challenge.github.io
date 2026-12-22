@@ -1,0 +1,345 @@
+/* Conference layout: original Newsreader identity, centred page body. */
+:root{--ui:Arial,Helvetica,sans-serif;--quiet:#60586a;--shell:1180px}
+.conference-site .nav-inner,.conference-site footer>div{max-width:var(--shell)}
+.conference-site .primary-nav{font-family:var(--ui)}
+.conference-site .primary-nav a,.conference-site .nav-dropdown summary{font-size:15px}
+.nav-dropdown-menu.organization-menu{min-width:220px;left:auto;right:0}
+.conference-layout{width:calc(100% - 64px);max-width:1080px;margin:44px auto 0}
+.conference-layout .content{width:100%;min-width:0;margin:0;padding-top:0}
+.conference-layout .content>section{margin-top:48px}
+.conference-layout .content>section:first-child{margin-top:0}
+.conference-site h2{border-bottom:1px solid #d8c9e3;padding-bottom:14px}
+.conference-site h2::after{content:'';display:block;position:absolute;left:0;bottom:-1px;width:96px;height:4px;background:var(--purple);pointer-events:none}
+.home-page .conference-layout{margin-top:56px}
+.conference-site .callout{background:#f3edf8;padding:22px 28px;border-left:3px solid var(--purple)}
+.conference-site .capability-figure{width:90%;max-width:840px;margin:26px auto 18px}
+#evaluation>h3{margin:24px 0 8px}
+/* A compact 4:1 landscape keeps the skyline framing independent of text height. */
+.conference-hero{display:grid;isolation:isolate;color:white;background:#251b3c}
+.conference-hero::before{content:'';grid-area:1/1;align-self:end;width:100%;aspect-ratio:4/1;background-image:linear-gradient(90deg,rgb(31,17,52) 12%,rgba(38,24,65,.83) 46%,rgba(26,27,60,.25)),url('asli-singapore-hero.png');background-size:100% 100%,90% auto;background-position:center,right 25%;background-repeat:no-repeat}
+.hero-inner{grid-area:1/1;align-self:center;position:relative;z-index:1;min-width:0;width:calc(100% - 64px);max-width:var(--shell);margin:auto;padding:14px 0 16px}
+.hero-kicker{font-family:var(--ui);font-size:15px;letter-spacing:1.5px;font-weight:600;display:flex;align-items:center;gap:18px;margin-bottom:8px}
+.hero-kicker span{font-size:14px;letter-spacing:0;font-weight:400;padding-left:18px;border-left:1px solid #a194b1}
+.conference-hero h1{font-size:clamp(40px,4.4vw,56px);line-height:1.06;letter-spacing:-.7px;color:white}
+.conference-hero .subtitle{color:#f3edf8;font-size:24px;line-height:1.35;margin-top:8px}
+.hero-meta{display:flex;align-items:center;gap:24px;margin-top:10px;font-family:var(--ui);font-size:14px;line-height:1.6}
+.hero-meta a{color:white;text-decoration:none;font-weight:600}
+.hero-meta a:hover{background:none;text-decoration:underline}
+.hero-meta p span{color:#e5deec}
+.site-identity{display:flex;align-items:center;gap:16px}
+.asli-logo{display:flex;align-items:center;position:relative;padding-left:16px}
+.asli-logo::before{content:"";position:absolute;left:0;height:32px;border-left:1px solid #ddd6e4}
+.asli-logo:hover{background:white}
+.asli-logo img{display:block;object-fit:contain}
+.conference-hero .hero-links>a:not(.button-link){color:white}
+.conference-hero .hero-links>a:not(.button-link):hover{background:none;border-color:white}
+.conference-hero a:focus-visible{outline-color:white}
+.hero-meta strong{font-weight:600}
+.hero-meta p span::before{content:" · ";margin-inline:4px}
+.conference-hero .hero-inner{padding-block:24px 26px}
+.conference-hero .hero-links .button-link{padding:11px 19px}
+.eoi-form{margin-top:16px;font:16px/1.45 var(--ui)}
+.eoi-form label{display:block;font-size:15px;font-weight:600;margin-top:16px}
+.eoi-form input:not([type=checkbox]){width:100%;background:white;color:var(--ink);border:1px solid #968ba2;border-radius:3px;padding:11px 12px;margin-top:6px;font:inherit}
+.eoi-form small{display:block;margin-top:6px;color:var(--quiet);font-size:14px}
+.eoi-form .eoi-permission{display:flex;gap:10px;font-weight:400;margin-block:20px}
+.eoi-permission input{accent-color:var(--purple);margin:3px 0 0;width:17px;height:17px;flex-shrink:0}
+.eoi-form button{border:0;background:var(--purple);font:600 16px/1.4 var(--ui);color:white;display:inline-block;text-decoration:none;padding:12px 20px;border-radius:3px;cursor:pointer}
+.eoi-form button:hover{background:#32134f}
+.eoi-form button:disabled{cursor:wait;opacity:.68}
+.eoi-form [role=status]:not(:empty){margin:14px 0 0;font-size:15px;color:#34214c}
+.eoi-form [role=status].error{color:#8c1b23}
+#eoi .fine-print{display:block;margin-top:16px;font:14px/1.55 var(--ui);color:var(--quiet)}
+@media(max-width:980px){
+ .site-identity{gap:10px}
+ .asli-logo{padding-left:10px}
+ .asli-logo img{width:54px;height:54px}
+}
+@media(min-width:721px) and (max-width:930px){
+ .nav-inner{flex-wrap:wrap;justify-content:center;gap:0 18px;padding:4px 0}
+ .conference-site .primary-nav a,.conference-site .nav-dropdown summary{font-size:14px;padding-inline:6px}
+ html{scroll-padding-top:124px}
+}
+.conference-hero .hero-links{gap:22px;margin-top:10px;font:15px/1.4 var(--ui)}
+.conference-hero .button-link{background:white;color:var(--purple);border:1px solid white;box-shadow:none;padding:8px 18px;border-radius:3px}
+.conference-hero .button-link:hover{background:#eee4f7;transform:none}
+.hero-links .hero-availability{margin:0;color:#eee5f5;font:14px/1.4 var(--ui)}
+.sponsor-band{background:#fff;border-bottom:1px solid var(--line)}
+.sponsor-band-inner{display:flex;align-items:center;flex-wrap:wrap;gap:16px 24px;width:calc(100% - 64px);max-width:var(--shell);margin:auto;padding:18px 0;font:14px/1.5 var(--ui)}
+.sponsor-band-inner>p,.affiliation-inner>p{width:108px;flex-shrink:0;margin:0;font:700 12px/1.4 var(--ui);letter-spacing:.8px;text-transform:uppercase;color:var(--purple)}
+.sponsor-logo{display:block;width:233px;max-width:100%}
+.sponsor-logo img{display:block;width:100%;height:auto}
+.sponsor-band .sponsor-logo{width:188px}
+.affiliation-band{background:white;border-bottom:1px solid var(--line)}
+.affiliation-inner{display:grid;grid-template-columns:108px minmax(0,1fr);align-items:center;gap:24px;max-width:var(--shell);width:calc(100% - 64px);margin:auto;padding:18px 0;font:14px/1.4 var(--ui)}
+.affiliation-inner>p{width:auto}
+.affiliation-inner ul{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:center;gap:24px;list-style:none;padding:0;margin:0;min-width:0}
+.institution{min-width:0}
+.institution a{display:flex;align-items:center;justify-content:center;min-height:64px;text-decoration:none;padding:4px;color:var(--ink);font-weight:700}
+.institution a:hover{background:var(--tint);color:var(--purple)}
+.institution img{display:block;width:100%;max-width:170px;height:54px;object-fit:contain}
+.institution img[src$="/melbourne.svg"]{height:78px}
+.institution .institution-with-name{gap:10px;font-size:18px}
+.institution-with-name img{width:38px;flex-shrink:0}
+.opening-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:36px;margin-bottom:52px}
+.opening-grid h2{font-size:26px;margin-bottom:19px}
+.announcement-feed{height:320px;overflow-y:auto;overscroll-behavior-y:contain;scrollbar-gutter:stable;scrollbar-width:thin;scrollbar-color:#ac95be #f2edf6;padding-right:16px}
+.announcement-list{list-style:none;padding:0;margin:0}
+.announcement-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-bottom:8px}
+.announcement-meta time{font:600 14px/1.5 var(--ui);color:var(--purple)}
+.updates-scroll-hint{font:13px/1.5 var(--ui);color:var(--quiet);margin-top:14px}
+.announcement+.announcement{border-top:1px solid var(--line);margin-top:18px;padding-top:17px}
+.entry-label{display:block;font:12px/1.4 var(--ui);letter-spacing:.65px;text-transform:uppercase;color:var(--quiet)}
+.announcement h3{font-size:21px;line-height:1.3;margin:6px 0 8px}
+.announcement p{font-size:17px;line-height:1.5}
+.announcement>a{display:inline-block;margin-top:8px;font-size:16px}
+.dates-panel{background:#f3edf8;padding:22px 24px;border:0}
+.conference-site .dates-panel h2{border:0;padding:0;margin-bottom:16px}
+.conference-site .dates-panel h2::after{display:none}
+.dates-panel .entry-label{font-size:12px;margin-bottom:8px}
+.date-status{font:400 .85em/1.4 var(--serif);color:var(--quiet);white-space:nowrap}
+.dates-panel .dates-table{font-size:16px;line-height:1.4}
+.dates-panel .dates-table th{width:32%;font-weight:600;padding-right:12px}
+.dates-panel .dates-table th,.dates-panel .dates-table td{padding-top:10px;padding-bottom:10px}
+.dates-panel .fine-print{font-size:14px;line-height:1.4;margin-top:12px;color:var(--quiet)}
+.dates-panel .section-link{display:inline-block;margin-top:10px;font-size:16px}
+.community-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:26px}
+.availability{display:inline-block;font:12px/1.4 var(--ui);padding:4px 8px;background:#eee6f5;color:#594071;border-radius:3px}
+.community-channel{display:flex;align-items:start;gap:20px;padding:24px;background:#f8f6fa;border:1px solid var(--line)}
+.channel-symbol{display:flex;align-items:center;justify-content:center;width:46px;height:46px;border:1px solid #d5c6e1;color:var(--purple);font:600 25px var(--ui);flex-shrink:0;border-radius:8px}
+.community-channel h3{margin-bottom:9px}
+.community-channel p{margin-top:12px;font-size:17px;line-height:1.5}
+.sponsor-layout{display:flex;flex-wrap:wrap;gap:22px 32px;align-items:center}
+.conference-site .organizers{--cols:5;--gx:20px;display:flex;flex-wrap:wrap;gap:32px var(--gx);justify-content:center}
+.conference-site .organizer{flex:0 0 calc((100% + var(--gx)) / var(--cols) - var(--gx))}
+@media(min-width:1081px){.conference-site #organizers .organizers{--cols:6}}
+@media(max-width:1080px){.conference-site .organizers{--cols:4}}
+@media(max-width:840px){.conference-site .organizers{--cols:3}}
+.portrait-frame{display:block;overflow:hidden;border-radius:5px}
+.conference-site .portrait-frame img{width:100%;height:100%;border-radius:0}
+.conference-site .portrait-frame,.conference-site .portrait-placeholder{width:68px;height:68px;flex-basis:68px}
+.conference-site .references{font-size:16px;color:var(--quiet)}
+.conference-site .references h2{color:var(--ink)}
+.site-preview .hero-inner,.site-preview .affiliation-inner,.site-preview .sponsor-band-inner{width:calc(100% - 48px)}
+@media(max-width:1400px){
+ /* Extra height for wrapped text extends the purple canvas, without enlarging the skyline. */
+ .conference-hero::before{background-image:linear-gradient(#251b3c,transparent 8%),linear-gradient(90deg,rgb(31,17,52) 12%,rgba(38,24,65,.83) 46%,rgba(26,27,60,.25)),url('asli-singapore-hero.png');background-size:100% 100%,100% 100%,90% auto;background-position:center,center,right 25%}
+}
+@media(max-width:1200px) and (min-width:1041px){
+ .opening-grid{gap:24px;grid-template-columns:1fr 1fr}
+}
+@media(max-width:1040px){
+ .conference-layout{display:block;margin-top:24px}
+ .home-page .conference-layout{margin-top:40px}
+ .hero-kicker{flex-wrap:wrap;row-gap:6px}
+ .hero-meta{gap:18px}
+ .affiliation-inner ul{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 28px}
+ .opening-grid{gap:28px}
+}
+@media(max-width:720px){
+ .conference-layout,.hero-inner,.affiliation-inner,.sponsor-band-inner{width:calc(100% - 40px)}
+ .hero-inner{padding:14px 0 16px}
+ .conference-hero::before{aspect-ratio:2/1;background-image:linear-gradient(#251b3c,transparent 65%),linear-gradient(90deg,rgba(31,17,52,.85),rgba(38,24,65,.38)),url('asli-singapore-hero.png');background-size:100% 100%,100% 100%,cover;background-position:center,right bottom,right center}
+ .hero-kicker{display:block;font-size:14px;margin-bottom:18px}
+ .hero-kicker span{display:block;border:0;padding:0;margin-top:6px;font-size:12px;letter-spacing:0}
+ .conference-hero h1{font-size:40px}
+ .conference-hero .subtitle{font-size:22px;line-height:1.4}
+ .hero-meta{display:block;margin-top:18px;font-size:13px}
+ .hero-meta p span{display:block;margin-left:0}
+ .hero-meta p span::before{content:none}
+ .hero-meta strong{font-size:15px}
+ .conference-hero .hero-links .button-link{padding:10px 14px}
+ .conference-hero .hero-inner{padding-block:26px 32px}
+ .site-identity .asli-logo img{width:52px;height:52px}
+ .conference-hero .hero-links{gap:16px;margin-top:22px;font-size:14px}
+ .conference-hero .button-link{padding:12px 14px}
+ .affiliation-inner{display:block;padding:20px 0 24px;font-size:14px}
+ .affiliation-inner>p{margin-bottom:16px}
+ .affiliation-inner ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px}
+ .institution:last-child{grid-column:1/-1}
+ .institution img{max-width:150px;height:48px}
+ .institution img[src$="/melbourne.svg"]{height:64px}
+ .home-page .conference-layout{margin-top:32px}
+ .conference-site .callout{padding:18px 20px}
+ .conference-site .capability-figure{width:100%;margin-top:24px}
+ .sponsor-band-inner{padding:16px 0;gap:12px 16px}
+ .sponsor-band-inner>p{width:100%}
+ .opening-grid{grid-template-columns:1fr;gap:26px;margin-bottom:38px}
+ .opening-grid h2{font-size:25px}
+ .dates-panel{padding:20px}
+ .conference-layout .content>section{margin-top:38px}
+ .community-grid{grid-template-columns:1fr;gap:18px}
+ .community-channel{padding:20px}
+ .conference-site .organizers{--cols:2;--gx:16px;row-gap:28px}
+ .conference-site .portrait-frame,.conference-site .portrait-placeholder{width:62px;height:62px;flex-basis:62px}
+ .conference-site .primary-nav a,.conference-site .nav-dropdown summary{font-size:16px}
+}
+@media(max-width:390px){
+ .site-identity .wordmark img{width:40px;height:40px}
+ .site-identity{gap:6px}
+ .site-identity .asli-logo{padding-left:6px}
+ .menu-toggle{padding-inline:8px}
+}
+@media(max-width:364px){.site-identity .wordmark span{display:none}.conference-hero .hero-links{gap:12px;flex-wrap:wrap}}
+/* Shared invitation and the single participation guide. */
+.signup{padding:28px 32px;background:#f5f1f9;border-left:4px solid var(--purple)}
+.eoi-controls{display:flex;align-items:center;flex-wrap:wrap;gap:16px 22px}
+.eoi-receipt{margin:16px auto 0;font:15px/1.45 var(--ui)}
+.eoi-receipt iframe{display:block;border:0;width:100%;height:290px}
+.eoi-receipt [role=status]:empty{display:none}
+.eoi-receipt .eoi-controls{justify-content:center}
+.eoi-receipt button{cursor:pointer;color:var(--purple);background:none;border:0;font:inherit;text-decoration:underline;padding:6px 0}
+.conference-site .signup h2{padding:0;margin:0 0 6px;border:none;font-size:26px}
+.conference-site .signup h2::after{display:none}
+.signup p{line-height:1.5}
+.eoi-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px}
+.eoi-fields label{margin:0}
+.eoi-form .eoi-permission{margin-block:16px}
+.eoi-form input:not([type=checkbox]){font:400 16px/1.45 var(--ui)}
+.eoi-controls span{font-size:14px;color:var(--quiet)}
+.guide-steps ol{list-style:none;padding:0;counter-reset:guide;margin:28px 0 0}
+.guide-steps li{display:grid;grid-template-columns:42px minmax(0,1fr) 165px;gap:18px;padding:24px 0;border-top:1px solid var(--line);align-items:baseline;counter-increment:guide}
+.guide-steps li::before{content:counter(guide,decimal-leading-zero);color:var(--purple);font:600 20px var(--serif)}
+.guide-steps li span{font:600 14px/1.5 var(--ui);color:var(--purple);text-align:right}
+.guide-steps h3{margin-bottom:6px}
+.guide-steps p+p{margin-top:8px}
+/* Homepage resources and permanently visible capability definitions. */
+.benchmark-links,.dataset-links{display:flex;align-items:baseline;flex-wrap:wrap;gap:10px 24px;margin-top:22px;font:600 15px/1.5 var(--ui)}
+.benchmark-links>span{font-weight:400;color:var(--quiet)}
+.benchmark-links a,.dataset-links a{color:var(--purple);text-decoration-color:#b5a2ca}
+.benchmark-links a:hover,.dataset-links a:hover{color:white;background:var(--purple)}
+#capabilities>h3{margin-top:26px}
+#capabilities .capability-summary{margin-top:16px}
+.capability-figure a{display:block;cursor:zoom-in;background:white}
+.capability-figure figcaption{color:var(--quiet);font:14px/1.5 var(--ui);text-align:center}
+/* Local comparison controls leave the original layout intact. */
+.dataset .page-heading{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.dataset .page-heading .lead{flex-basis:100%;margin-top:4px}
+.dataset-switcher{display:inline-flex;gap:3px;padding:3px;background:var(--tint);border:1px solid #e2d8eb;border-radius:8px;font:600 14px/1.4 var(--ui)}
+.dataset-switcher a{display:block;text-decoration:none;padding:8px 16px;border-radius:5px;color:var(--purple)}
+.dataset-switcher a:hover{background:#e6dfee}
+.dataset-switcher a[aria-current]{color:#fff;background:var(--purple)}
+.dataset .split-table{font-variant-numeric:tabular-nums}
+.dataset .split-table thead th{vertical-align:bottom;color:var(--quiet);font:600 14px/1.4 var(--ui)}
+.dataset .split-table thead th:first-child{width:21%}
+.dataset .split-table thead th:nth-child(2){width:31%}
+.dataset .split-table thead th:nth-child(4){width:19%}
+.dataset .knowledge-subset{font-size:16px;color:var(--quiet)}
+.dataset .split-table .knowledge-subset{display:block;line-height:1.35}
+.dataset .split-table :is(th,td):nth-last-child(-n+3){text-align:right}
+.dataset .split-table tfoot{font-weight:600;background:var(--tint)}
+.dataset .split-table :is(th,td){padding:12px}
+.dataset #challenge-data .table-scroll:has(.split-table){margin-bottom:12px}
+.dataset .fine-print{font-size:16px;color:var(--quiet);margin-top:12px}
+.dataset .fine-print+h3{margin:26px 0 8px}
+.dataset .fine-print~p+p:not(.notice){margin-top:12px}
+.question-gallery{margin-top:24px}
+.question-row{display:flex;gap:16px;align-items:flex-start}
+.question-row+.question-row{margin-top:16px}
+.question-row .example-image{flex:var(--panel-width) 1 0;min-width:0;position:relative;border-radius:12px}
+.question-row .example-image:hover,.question-row .example-image:focus-visible{outline:2px solid var(--purple);outline-offset:3px}
+.question-gallery .figure-source{font:14px/1.5 var(--ui);color:var(--quiet)}
+@media(max-width:880px){
+ .question-row{flex-wrap:wrap;justify-content:center}
+ .question-row .example-image{flex:1 1 40%;max-width:calc(var(--panel-width) * .58px)}
+ .question-row:last-of-type .example-image{flex-basis:100%}
+}
+@media(max-width:720px){
+ .signup{padding:20px}
+ .eoi-receipt iframe{height:450px;width:calc(100% + 40px);margin-inline:-20px}
+ .eoi-form .eoi-controls{gap:10px}
+ .eoi-fields label{min-width:0}
+ .eoi-fields{grid-template-columns:1fr}
+ .eoi-fields input::placeholder{font-size:13px}
+ .guide-steps li{grid-template-columns:30px minmax(0,1fr);gap:8px 10px}
+ .guide-steps li span{grid-area:1/2;text-align:left}
+ .guide-steps li div{grid-column:2}
+ .benchmark-links>span{flex-basis:100%}
+ .dataset .page-heading{gap:14px}
+ .dataset-switcher a{padding:8px 12px}
+ .dataset .split-table{display:block;font-size:16px;line-height:1.35}
+ .dataset .split-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .dataset .split-table :is(tbody,tfoot){display:block}
+ .dataset .split-table tr{display:grid;grid-template-columns:1.05fr 1.3fr .85fr;gap:6px 10px;padding:16px 4px;border-top:1px solid var(--line)}
+ .dataset .split-table :is(th,td){padding:0;border:0}
+ .dataset .split-table :is(tbody,tfoot) th{grid-column:1/-1;font-weight:600;font-size:18px}
+ .dataset .split-table tbody td:nth-child(2){grid-column:1/-1;font-size:15px;line-height:1.5;margin-bottom:6px}
+ .dataset .split-table td::before{content:attr(data-label);font:500 12px/1.25 var(--ui);color:var(--quiet)}
+ .dataset .split-table tbody td:nth-child(2)::before{margin-right:8px}
+ .dataset .split-table .knowledge-subset{display:inline-block;font-size:14px}
+ .dataset .split-table td:nth-last-child(-n+3){display:flex;flex-direction:column;text-align:left;font-size:17px;min-width:0}
+ .dataset .split-table td:nth-last-child(-n+3)::before{display:flex;align-items:end;min-height:2.5em;margin-bottom:6px}
+ .dataset .split-table tfoot td::before{display:none}
+ .dataset .split-table tfoot tr{padding:12px 4px}
+ .dataset .split-table tfoot th{font-size:16px}
+ .question-row .example-image{flex-basis:100%;max-width:min(100%,calc(var(--panel-width) * .65px))}
+}
+
+/* Each row selects a leaderboard and links to the same view. */
+.primary-nav .board-section-start{margin-top:6px;padding-top:11px;border-top:1px solid var(--line)}
+.board-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px 24px}
+.board-heading .lead{flex-basis:100%;margin:0}
+.board-sections{display:flex;flex-wrap:wrap;gap:10px 24px}
+.board-sections a{font:600 15px/1.4 var(--ui);color:var(--purple);text-decoration-color:#b5a2ca}
+.board-sections a:hover{background:var(--purple);color:#fff}
+.leaderboard .content>#rankings{margin-top:26px}
+#rankings h2{margin-bottom:16px}
+.board-scopes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 36px;margin:22px 0 32px}
+.board-scopes>div{padding-left:16px;border-left:3px solid var(--line)}
+.board-scopes dt{font-size:20px;font-weight:600;line-height:1.3}
+.board-scopes dd{margin:5px 0 0;font-size:18px;line-height:1.45}
+.board-scopes [aria-current]{border-color:var(--purple)}
+.board-scopes [aria-current] dt{color:var(--purple)}
+.question-groups{width:100%;margin-top:18px;border-collapse:collapse;table-layout:fixed;text-align:center;line-height:1.35}
+.question-groups :is(th,td){padding:12px 8px;border-bottom:1px solid var(--line)}
+.question-groups th:first-child{text-align:left;width:28%;padding-left:16px}
+.question-groups thead th{vertical-align:bottom;font:600 14px/1.4 var(--ui);color:var(--quiet)}
+.question-groups tbody th{font-weight:500}
+.question-groups tbody tr{cursor:pointer}
+.question-groups tbody tr:hover{background:#faf8fc}
+.question-groups tbody tr:has(a[aria-current]){background:#f4eef9;box-shadow:inset 4px 0 var(--purple)}
+.question-groups a{display:inline-block;color:var(--purple);text-decoration-color:#c3add6}
+.question-groups a[aria-current]{font-weight:600;text-decoration:none}
+.question-groups tr:hover a,.question-groups a:hover{background:transparent;color:var(--purple);text-decoration:underline}
+.question-groups .included{font:14px/1.4 var(--ui);color:var(--purple);text-wrap:balance}
+.question-groups .included span{display:none}
+.question-groups .excluded{color:#a99eb0}
+.ranking-rules{margin:12px 0 0}
+.ranking-rules>div{display:grid;grid-template-columns:270px 1fr;gap:16px;margin-top:10px}
+.ranking-rules dt{font-weight:600}
+.ranking-rules dd{margin:0}
+.leaderboard #baseline p{max-width:96ch}
+.leaderboard .fine-print{font-size:16px;color:var(--quiet);line-height:1.5}
+.leaderboard .empty-results{padding-block:24px;color:var(--quiet);background:#fbfafc}
+.leaderboard .results-table thead th{color:var(--ink)}
+.leaderboard .results-table thead th[scope="colgroup"]{font-weight:600}
+.leaderboard .results-table thead tr:last-child th{font:14px/1.4 var(--ui);color:var(--quiet)}
+.leaderboard #evaluation p{max-width:96ch}
+@media(max-width:900px){
+ .question-groups thead th{font-size:13px}
+ .question-groups :is(th,td){padding:11px 4px}
+ .question-groups th:first-child{padding-left:12px}
+}
+@media(max-width:720px){
+ #rankings h2{font-size:24px}
+ #rankings>p{font-size:16px;line-height:1.5}
+ .board-heading{row-gap:12px}
+ .board-heading .lead{font-size:20px}
+ .board-sections{order:1}
+ .board-scopes{grid-template-columns:1fr;gap:16px;margin:18px 0 28px}
+ .board-scopes>div{padding-left:12px}
+ .board-scopes dt{font-size:18px}
+ .board-scopes dd{font-size:16px}
+ .question-groups,.question-groups tbody{display:block}
+ .question-groups thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .question-groups tbody tr{display:block;text-align:left;padding:13px 16px;border-bottom:1px solid var(--line)}
+ .question-groups tbody tr:first-child{border-top:1px solid var(--line)}
+ .question-groups tbody :is(th,td){padding:0;border:0}
+ .question-groups tbody th:first-child{display:block;width:auto;padding:0 0 6px}
+ .question-groups .excluded,.coverage-key{display:none}
+ .question-groups .included{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:14px;line-height:1.6}
+ .question-groups .included span{display:inline;color:var(--quiet)}
+ .question-groups .included strong{max-width:48%;text-align:right}
+ .ranking-rules>div{display:block;margin-top:14px;line-height:1.45}
+ .ranking-rules dd{margin-top:3px}
+}

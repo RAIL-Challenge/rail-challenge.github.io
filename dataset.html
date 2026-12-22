@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#45236b">
+  <meta name="description" content="RAIL 2027 opens on 1 February. Test your audio-language model across five auditory capabilities with 5,000 new hidden questions and four leaderboards.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dataset | RAIL 2027 | IEEE ASLI 2027">
+  <meta property="og:description" content="RAIL 2027 opens on 1 February. Test your audio-language model across five auditory capabilities with 5,000 new hidden questions and four leaderboards.">
+  <title>Dataset | RAIL 2027 | IEEE ASLI 2027</title>
+  <link rel="icon" href="assets/rail-2027.png" type="image/png">
+  <link rel="preload" href="assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css?v=cc7af63eac">
+  <link rel="stylesheet" href="assets/conference.css?v=c0dd8092e5">
+  <script src="assets/navigation.js?v=08a5d33941" defer></script>
+</head>
+<body class="conference-site detail-page dataset">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-nav"><div class="nav-inner">
+  <div class="site-identity"><a class="wordmark" href="index.html" aria-label="RAIL 2027 home"><img src="assets/rail-2027.png" alt="" width="48" height="48">RAIL <span>2027</span></a>
+    <a class="asli-logo" href="https://2027.ieeeasli.org/" target="_blank" rel="noopener"><img src="assets/asli-2027-logo.jpg" width="64" height="64" alt="IEEE ASLI 2027 conference"></a>
+  </div>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation">Menu <span aria-hidden="true">+</span></button>
+  <nav id="main-navigation" class="primary-nav" aria-label="Main navigation"><a href="dataset.html" aria-current="page">Dataset</a><a href="registration.html">Participate</a><a href="timeline.html">Timeline</a><details class="nav-dropdown nav-leaderboards"><summary>Leaderboard</summary><div class="nav-dropdown-menu"><a href="leaderboard.html?board=overall" data-board-link="overall">Overall</a><a href="leaderboard.html?board=perception" data-board-link="perception">Auditory Perception</a><a href="leaderboard.html?board=reasoning" data-board-link="reasoning">Auditory Adaptive Reasoning</a><a href="leaderboard.html?board=memory" data-board-link="memory">Auditory Memory</a><a class="board-section-start" href="leaderboard.html#baseline">Baseline</a><a href="leaderboard.html#evaluation">Evaluation protocol</a></div></details><details class="nav-dropdown nav-organization"><summary>Organization</summary><div class="nav-dropdown-menu organization-menu"><a href="index.html#organizers">Organizers</a><a href="index.html#committee">Scientific Committee</a></div></details><a href="faq.html">Q&amp;A</a></nav>
+</div></header>
+<div class="conference-layout"><main id="main" class="content"><header class="page-heading"><h1>Dataset</h1>
+  <p class="lead">Train on the public RAIL benchmark. Compete on new, unseen questions.</p>
+</header>
+<section class="editorial-section" id="challenge-data">
+  <h2>Challenge data</h2>
+  <p>The original RAIL benchmark contains <strong>5,306 public questions</strong> across 32 subcapabilities. The RAIL 2027 hidden test will contain <strong>5,000 new questions</strong>, with 1,000 for each of the five capabilities.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Challenge data by capability">
+    <table class="data-table split-table">
+      <caption class="sr-only">Joint leaderboards, subcapabilities, public questions and hidden questions</caption>
+      <thead><tr><th scope="col">Auditory capability</th><th scope="col">Joint leaderboard</th><th scope="col">Subcapabilities</th><th scope="col">Training &amp; development</th><th scope="col">Hidden test</th></tr></thead>
+      <tbody><tr><th scope="row">Auditory processing</th><td data-label="Joint leaderboard"><a href="leaderboard.html?board=perception#rankings">Auditory Perception</a></td><td data-label="Subcapabilities">7</td><td data-label="Training &amp; development">1,170</td><td data-label="Hidden test">1,000</td></tr><tr><th scope="row">Acquired knowledge</th><td data-label="Joint leaderboard"><a href="leaderboard.html?board=perception#rankings">Auditory Perception</a> <span class="knowledge-subset">(Mechanical Knowledge only)</span></td><td data-label="Subcapabilities">7</td><td data-label="Training &amp; development">1,014</td><td data-label="Hidden test">1,000</td></tr><tr><th scope="row">Reasoning</th><td data-label="Joint leaderboard"><a href="leaderboard.html?board=reasoning#rankings">Auditory Adaptive Reasoning</a></td><td data-label="Subcapabilities">3</td><td data-label="Training &amp; development">322</td><td data-label="Hidden test">1,000</td></tr><tr><th scope="row">Processing efficiency</th><td data-label="Joint leaderboard"><a href="leaderboard.html?board=reasoning#rankings">Auditory Adaptive Reasoning</a></td><td data-label="Subcapabilities">9</td><td data-label="Training &amp; development">1,800</td><td data-label="Hidden test">1,000</td></tr><tr><th scope="row">Auditory memory</th><td data-label="Joint leaderboard"><a href="leaderboard.html?board=memory#rankings">Auditory Memory</a></td><td data-label="Subcapabilities">6</td><td data-label="Training &amp; development">1,000</td><td data-label="Hidden test">1,000</td></tr></tbody>
+      <tfoot><tr><th scope="row" colspan="2">Total</th><td>32</td><td>5,306</td><td>5,000</td></tr></tfoot>
+    </table>
+  </div><p class="fine-print">Counts cover each full capability. The <a href="leaderboard.html#rankings">Overall leaderboard</a> uses all 5,000 hidden questions.</p>
+  <h3>Using the public data</h3>
+  <p>Teams may use all 5,306 public RAIL questions for training, development and local evaluation. The <code>test</code> split on Hugging Face refers to the original benchmark. Only the 5,000 new hidden questions will count towards the RAIL 2027 rankings.</p>
+  <p>You may also use additional public or self-generated data. Disclose all external training data in your method description and avoid overlap with the hidden test.</p>
+  <p class="notice"><strong>Start now with the <a href="#resources">public benchmark</a>.</strong> The challenge data package, usage examples and <a href="leaderboard.html#baseline">Omni-R1 baseline</a> are scheduled for 1 February 2027. <a href="registration.html#eoi">See registration updates</a>.</p>
+  <nav id="resources" class="dataset-links" aria-label="Data resources">
+    <a href="https://huggingface.co/datasets/AIMS-RAIL/RAIL" target="_blank" rel="noopener">Hugging Face dataset ↗</a>
+    <a href="https://github.com/AIMS-RAIL/RAIL" target="_blank" rel="noopener">GitHub ↗</a>
+    <a href="https://arxiv.org/abs/2606.11260v2" target="_blank" rel="noopener">Paper ↗</a>
+  </nav>
+</section>
+<section id="examples">
+  <h2>Sample questions</h2>
+  <p>Select a panel to enlarge two public examples. The Acquired Knowledge panel illustrates Listening Ability (speaker intent) and Mechanical Knowledge (machine function). The Overall ranking includes both task types. Auditory Perception includes only Mechanical Knowledge from this panel.</p>
+  <figure class="question-gallery">
+    <div class="question-row"><a class="example-image" href="assets/examples/rail-auditory-processing.webp" target="_blank" rel="noopener" style="--panel-width:576" aria-label="Enlarge auditory processing examples"><img src="assets/examples/rail-auditory-processing.webp" width="576" height="619" alt="RAIL paper examples of distinguishing overlapping phonemes and detecting an irregular rhythm." loading="lazy" decoding="async"></a><a class="example-image" href="assets/examples/rail-acquired-knowledge.webp" target="_blank" rel="noopener" style="--panel-width:730" aria-label="Enlarge acquired knowledge examples"><img src="assets/examples/rail-acquired-knowledge.webp" width="730" height="619" alt="RAIL paper examples of identifying intent from speech and inferring a machine function from its sound." loading="lazy" decoding="async"></a><a class="example-image" href="assets/examples/rail-efficiency.webp" target="_blank" rel="noopener" style="--panel-width:660" aria-label="Enlarge processing efficiency examples"><img src="assets/examples/rail-efficiency.webp" width="660" height="619" alt="RAIL paper examples of speaker comparison and efficient recognition of spoken commands." loading="lazy" decoding="async"></a></div><div class="question-row"><a class="example-image" href="assets/examples/rail-reasoning.webp" target="_blank" rel="noopener" style="--panel-width:1096" aria-label="Enlarge fluid reasoning examples"><img src="assets/examples/rail-reasoning.webp" width="1096" height="551" alt="RAIL paper examples of sequential rule application and induction over audio clips." loading="lazy" decoding="async"></a><a class="example-image" href="assets/examples/rail-memory.webp" target="_blank" rel="noopener" style="--panel-width:880" aria-label="Enlarge auditory memory examples"><img src="assets/examples/rail-memory.webp" width="880" height="551" alt="RAIL paper examples of updating a spoken shopping list and recalling learned word associations." loading="lazy" decoding="async"></a></div>
+    <figcaption class="figure-source">Cropped panels from Jin et al., <a href="https://arxiv.org/html/2606.11260v2#S3.F3" target="_blank" rel="noopener">RAIL (2026), Figure 3</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></figcaption>
+  </figure>
+</section></main></div>
+<footer><div><a class="footer-brand" href="index.html"><img src="assets/rail-2027.png" alt="" width="28" height="28">RAIL 2027</a><span>IEEE ASLI 2027 Challenge</span><nav aria-label="Footer"><a href="faq.html">Q&amp;A</a><a href="mailto:siyi.wang.4@student.unimelb.edu.au,jiaheng.dong@student.unimelb.edu.au">Contact us</a></nav></div></footer>
+</body></html>

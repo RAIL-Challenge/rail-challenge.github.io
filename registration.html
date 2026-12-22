@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#45236b">
+  <meta name="description" content="RAIL 2027 opens on 1 February. Test your audio-language model across five auditory capabilities with 5,000 new hidden questions and four leaderboards.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="How to participate | RAIL 2027 | IEEE ASLI 2027">
+  <meta property="og:description" content="RAIL 2027 opens on 1 February. Test your audio-language model across five auditory capabilities with 5,000 new hidden questions and four leaderboards.">
+  <title>How to participate | RAIL 2027 | IEEE ASLI 2027</title>
+  <link rel="icon" href="assets/rail-2027.png" type="image/png">
+  <link rel="preload" href="assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css?v=cc7af63eac">
+  <link rel="stylesheet" href="assets/conference.css?v=c0dd8092e5">
+  <script src="assets/navigation.js?v=08a5d33941" defer></script>
+</head>
+<body class="conference-site detail-page registration">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-nav"><div class="nav-inner">
+  <div class="site-identity"><a class="wordmark" href="index.html" aria-label="RAIL 2027 home"><img src="assets/rail-2027.png" alt="" width="48" height="48">RAIL <span>2027</span></a>
+    <a class="asli-logo" href="https://2027.ieeeasli.org/" target="_blank" rel="noopener"><img src="assets/asli-2027-logo.jpg" width="64" height="64" alt="IEEE ASLI 2027 conference"></a>
+  </div>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation">Menu <span aria-hidden="true">+</span></button>
+  <nav id="main-navigation" class="primary-nav" aria-label="Main navigation"><a href="dataset.html">Dataset</a><a href="registration.html" aria-current="page">Participate</a><a href="timeline.html">Timeline</a><details class="nav-dropdown nav-leaderboards"><summary>Leaderboard</summary><div class="nav-dropdown-menu"><a href="leaderboard.html?board=overall" data-board-link="overall">Overall</a><a href="leaderboard.html?board=perception" data-board-link="perception">Auditory Perception</a><a href="leaderboard.html?board=reasoning" data-board-link="reasoning">Auditory Adaptive Reasoning</a><a href="leaderboard.html?board=memory" data-board-link="memory">Auditory Memory</a><a class="board-section-start" href="leaderboard.html#baseline">Baseline</a><a href="leaderboard.html#evaluation">Evaluation protocol</a></div></details><details class="nav-dropdown nav-organization"><summary>Organization</summary><div class="nav-dropdown-menu organization-menu"><a href="index.html#organizers">Organizers</a><a href="index.html#committee">Scientific Committee</a></div></details><a href="faq.html">Q&amp;A</a></nav>
+</div></header>
+<div class="conference-layout"><main id="main" class="content"><header class="page-heading"><h1>How to participate</h1><p class="lead">Enter one system for all four leaderboards. The challenge opens on <strong>1 February 2027</strong>.</p></header>
+<section id="eoi" class="signup" aria-labelledby="eoi-heading">
+  <h2 id="eoi-heading">Register your interest</h2>
+  <p id="eoi-description">Get the team registration link, data release announcements and submission reminders by email.</p>
+  <form class="eoi-form" method="post" action="https://docs.google.com/forms/d/e/1FAIpQLSc_7mpsh3g8OtSiRWDIrJhn9detbqWFrQIn1ZfK2JQrY_es5A/formResponse?embedded=true">
+    <div class="eoi-fields">
+      <label>Email address<input type="email" name="emailAddress" maxlength="254" autocomplete="email" placeholder="Your email address" required></label>
+      <label>Institution, faculty or lab<input name="entry.1222289668" maxlength="160" autocomplete="organization" placeholder="University, company or Independent" pattern=".*\S.*" required></label>
+    </div>
+    <label class="eoi-permission"><input type="checkbox" name="entry.890412445" value="I agree to receive RAIL 2027 registration, data release and submission updates by email." required>I agree to receive RAIL 2027 registration, data release and submission updates by email.</label>
+    <div class="eoi-controls"><button type="submit">Sign up for updates</button><span>Your details go directly to the organisers via Google Forms.</span></div>
+  </form>
+  <div class="eoi-receipt" hidden>
+    <p role="status"></p>
+    <iframe title="Google Forms submission result" name="eoi-receipt" referrerpolicy="no-referrer"></iframe>
+    <div class="eoi-controls"><button type="button">Back to form</button><a href="https://docs.google.com/forms/d/e/1FAIpQLSc_7mpsh3g8OtSiRWDIrJhn9detbqWFrQIn1ZfK2JQrY_es5A/viewform" target="_blank" rel="noopener noreferrer">Open Google Form ↗</a></div>
+  </div>
+  <p class="fine-print">Expressing interest is optional. <strong>You must still register your team to participate in the challenge.</strong></p>
+  <script src="assets/interest.js?v=187374443c" defer></script>
+</section>
+<section id="steps" class="guide-steps">
+  <h2>From registration to results</h2>
+  <p>Students, researchers, industry teams and independent participants are welcome. This is the planned process. We’ll add the registration link and final instructions here before each stage opens.</p>
+  <ol>
+    <li><div><h3>Register your team</h3><p>We’ll post the team registration link here when the challenge opens. Register once for all five capabilities. Joining the email list does not enter your team.</p></div><span>1 February</span></li>
+    <li><div><h3>Develop and test</h3><p>Start with the <a href="dataset.html">public RAIL questions</a>. Adapt the <a href="leaderboard.html#baseline">Omni-R1 baseline</a> or use another open-source audio-language model.</p></div><span>February – May</span></li>
+    <li id="submission"><div><h3>Submit your system</h3><p>Prepare <mark>one reproducible system and a short method description</mark> for Codabench. Include the model version, dependencies and inference instructions. Disclose all external training data.</p>
+    <p>We’ll publish the competition link, file formats, example package, compute limits and exact closing time before submissions open.</p></div><span>17 May · planned</span></li>
+    <li><div><h3>Check the rankings</h3><p>We’ll publish the <a href="leaderboard.html">results</a> after evaluating systems on 5,000 new hidden questions. Teams preparing a challenge paper should check the <a href="timeline.html">paper deadlines</a>.</p></div><span>31 May · planned</span></li>
+  </ol>
+</section>
+<section id="papers">
+  <h2>Challenge papers</h2>
+  <p>The organisers will submit an overview paper describing the tasks, data, baseline and evaluation protocol. The top three Overall teams and the winner of each joint leaderboard will be invited to submit system papers by <strong>17 June 2027</strong>.</p>
+  <p>System papers have a three-page limit for technical content and undergo independent single-blind review. Accepted papers will be presented at IEEE ASLI and published in IEEE Xplore as part of ASLI-C. See the <a href="https://2027.ieeeasli.org/call-for-challenge-proposals/" target="_blank" rel="noopener">official paper guidelines ↗</a>.</p>
+</section></main></div>
+<footer><div><a class="footer-brand" href="index.html"><img src="assets/rail-2027.png" alt="" width="28" height="28">RAIL 2027</a><span>IEEE ASLI 2027 Challenge</span><nav aria-label="Footer"><a href="faq.html">Q&amp;A</a><a href="mailto:siyi.wang.4@student.unimelb.edu.au,jiaheng.dong@student.unimelb.edu.au">Contact us</a></nav></div></footer>
+</body></html>

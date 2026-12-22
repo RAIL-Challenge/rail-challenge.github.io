@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#45236b">
+  <meta name="description" content="RAIL 2027 opens on 1 February. Test your audio-language model across five auditory capabilities with 5,000 new hidden questions and four leaderboards.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Leaderboard | RAIL 2027 | IEEE ASLI 2027">
+  <meta property="og:description" content="RAIL 2027 opens on 1 February. Test your audio-language model across five auditory capabilities with 5,000 new hidden questions and four leaderboards.">
+  <title>Leaderboard | RAIL 2027 | IEEE ASLI 2027</title>
+  <link rel="icon" href="assets/rail-2027.png" type="image/png">
+  <link rel="preload" href="assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css?v=cc7af63eac">
+  <link rel="stylesheet" href="assets/conference.css?v=c0dd8092e5">
+  <script src="assets/navigation.js?v=08a5d33941" defer></script>
+</head>
+<body class="conference-site detail-page leaderboard">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-nav"><div class="nav-inner">
+  <div class="site-identity"><a class="wordmark" href="index.html" aria-label="RAIL 2027 home"><img src="assets/rail-2027.png" alt="" width="48" height="48">RAIL <span>2027</span></a>
+    <a class="asli-logo" href="https://2027.ieeeasli.org/" target="_blank" rel="noopener"><img src="assets/asli-2027-logo.jpg" width="64" height="64" alt="IEEE ASLI 2027 conference"></a>
+  </div>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation">Menu <span aria-hidden="true">+</span></button>
+  <nav id="main-navigation" class="primary-nav" aria-label="Main navigation"><a href="dataset.html">Dataset</a><a href="registration.html">Participate</a><a href="timeline.html">Timeline</a><details class="nav-dropdown nav-leaderboards" data-active="true"><summary>Leaderboard</summary><div class="nav-dropdown-menu"><a href="leaderboard.html?board=overall" data-board-link="overall">Overall</a><a href="leaderboard.html?board=perception" data-board-link="perception">Auditory Perception</a><a href="leaderboard.html?board=reasoning" data-board-link="reasoning">Auditory Adaptive Reasoning</a><a href="leaderboard.html?board=memory" data-board-link="memory">Auditory Memory</a><a class="board-section-start" href="#baseline">Baseline</a><a href="#evaluation">Evaluation protocol</a></div></details><details class="nav-dropdown nav-organization"><summary>Organization</summary><div class="nav-dropdown-menu organization-menu"><a href="index.html#organizers">Organizers</a><a href="index.html#committee">Scientific Committee</a></div></details><a href="faq.html">Q&amp;A</a></nav>
+</div></header>
+<div class="conference-layout"><main id="main" class="content"><header class="page-heading board-heading">
+  <h1>Leaderboard</h1>
+  <nav class="board-sections" aria-label="Leaderboard sections">
+    <a href="#baseline">Baseline <span aria-hidden="true">↓</span></a>
+    <a href="#evaluation">Evaluation protocol <span aria-hidden="true">↓</span></a>
+  </nav>
+  <p class="lead">One submission enters all four rankings. Results are planned for 31 May 2027.</p>
+</header>
+<section id="rankings">
+  <h2>What each leaderboard measures</h2>
+  <dl class="board-scopes"><div data-scope="overall"><dt>Overall</dt><dd>The Overall ranking measures one system across all five capabilities in speech, music and environmental audio. It covers all 5,000 hidden questions, including all seven areas of Acquired Knowledge.</dd></div><div data-scope="perception"><dt>Auditory Perception</dt><dd>Systems distinguish speech sounds, separate overlapping phonemes, understand speech in noise, judge pitch and rhythm, and locate sounds. In Mechanical Knowledge, systems identify machines, detect abnormal operation and infer a device’s function from its sound.</dd></div><div data-scope="reasoning"><dt>Auditory Adaptive Reasoning</dt><dd>Systems infer patterns across clips, apply rules in sequence and solve quantitative problems from audio. On simpler tasks such as recognising a spoken digit or matching a speaker, the ranking rewards correct answers with fewer reasoning tokens.</dd></div><div data-scope="memory"><dt>Auditory Memory</dt><dd>Six tasks test ordered recall, free recall, learned associations, details of connected speech, memory for sound patterns and working memory. For example, a system must track changes to a spoken shopping list and recall the final items.</dd></div></dl>
+  <h2>Questions included in each ranking</h2>
+  <p id="coverage-guide">Each row shows which hidden questions count towards one ranking. <span class="coverage-key">A dash means that capability is excluded.</span> Select a row to view results.</p>
+  <table class="question-groups" aria-describedby="coverage-guide">
+    <caption class="sr-only">Questions included in each leaderboard</caption>
+    <thead><tr><th scope="col">Leaderboard</th><th scope="col">Auditory processing</th><th scope="col">Acquired knowledge</th><th scope="col">Reasoning</th><th scope="col">Processing efficiency</th><th scope="col">Memory</th></tr></thead>
+    <tbody><tr data-ranking="overall"><th scope="row"><a href="leaderboard.html?board=overall" data-board-link="overall" aria-current="true">Overall</a></th><td class="included" data-capability="processing"><span>Auditory processing</span><strong>All questions</strong></td><td class="included" data-capability="knowledge"><span>Acquired knowledge</span><strong>All questions</strong></td><td class="included" data-capability="reasoning"><span>Reasoning</span><strong>All questions</strong></td><td class="included" data-capability="efficiency"><span>Processing efficiency</span><strong>All questions</strong></td><td class="included" data-capability="memory"><span>Memory</span><strong>All questions</strong></td></tr><tr data-ranking="perception"><th scope="row"><a href="leaderboard.html?board=perception" data-board-link="perception">Auditory Perception</a></th><td class="included" data-capability="processing"><span>Auditory processing</span><strong>All questions</strong></td><td class="included" data-capability="knowledge"><span>Acquired knowledge</span><strong>Mechanical Knowledge only</strong></td><td class="excluded">–</td><td class="excluded">–</td><td class="excluded">–</td></tr><tr data-ranking="reasoning"><th scope="row"><a href="leaderboard.html?board=reasoning" data-board-link="reasoning">Auditory Adaptive Reasoning</a></th><td class="excluded">–</td><td class="excluded">–</td><td class="included" data-capability="reasoning"><span>Reasoning</span><strong>All questions</strong></td><td class="included" data-capability="efficiency"><span>Processing efficiency</span><strong>All questions</strong></td><td class="excluded">–</td></tr><tr data-ranking="memory"><th scope="row"><a href="leaderboard.html?board=memory" data-board-link="memory">Auditory Memory</a></th><td class="excluded">–</td><td class="excluded">–</td><td class="excluded">–</td><td class="excluded">–</td><td class="included" data-capability="memory"><span>Memory</span><strong>All questions</strong></td></tr></tbody>
+  </table>
+</section>
+<section id="results" class="leaderboard-section" aria-labelledby="board-title">
+  <h2 id="board-title" aria-live="polite">Overall results</h2>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Leaderboard results">
+    <table class="data-table results-table" aria-describedby="empty-description score-legend">
+      <caption class="sr-only">RAIL 2027 system scores</caption>
+      <colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup>
+      <thead><tr><th scope="col" rowspan="2">Rank</th><th scope="col" rowspan="2">Team</th><th scope="colgroup" colspan="2">Auditory processing</th><th scope="colgroup" colspan="2">Acquired knowledge</th><th scope="colgroup" colspan="2">Reasoning</th><th scope="colgroup" colspan="2">Processing efficiency</th><th scope="colgroup" colspan="2">Memory</th><th scope="colgroup" colspan="2">Overall</th></tr><tr><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <p id="empty-description" class="empty-results">Results will appear here after the hidden test.</p>
+  <p id="score-legend" class="fine-print">Each leaderboard shows all five capability scores. The selected ranking determines the order of teams.</p>
+</section>
+<section id="baseline">
+  <h2>Baseline</h2>
+  <p><a href="https://github.com/roudimit/Omni-R1" target="_blank" rel="noopener">Omni-R1 ↗</a> is the shared baseline for all four leaderboards. Teams may adapt it or use another open-source audio-language model.</p>
+  <p>We will release the RAIL baseline package on GitHub on <strong>1 February 2027</strong> and announce it here. It will include the checkpoint, prompts, inference scripts and example predictions. You can start now with the <a href="dataset.html#resources">public RAIL benchmark</a>.</p>
+</section>
+<section id="evaluation">
+  <h2 id="protocol">Evaluation protocol</h2>
+  <p>Each team submits one system for <strong>5,000 new hidden questions</strong>, with 1,000 per capability. The public questions are for training and development. See the <a href="dataset.html#examples">sample questions</a>.</p>
+  <h3>How we judge answers</h3>
+  <p><strong>Strict scoring</strong> checks whether an answer exactly matches an accepted reference variant. <strong>LLM judging</strong> checks whether it has the same meaning as the reference. The proposed judges are GPT-5.4, Claude Sonnet 5.5, and Gemini 3.8 Flash. They assess each answer independently. At least two must agree that it is correct.</p>
+  <h3>How we score each capability</h3>
+  <p>For auditory processing, acquired knowledge, reasoning, and memory, we report <strong>accuracy</strong>, the proportion of questions answered correctly.</p>
+  <p>For each budget from 0 to 50 reasoning tokens, we calculate the proportion of all processing efficiency questions answered correctly within that budget. The <strong>budgeted area under the accuracy curve (B-AUC)</strong> is the area under this curve divided by 50, so correct answers that use fewer reasoning tokens earn more credit.</p>
+  <p>We compute both metrics separately for strict and judged answers.</p>
+  <h3>How we rank teams</h3>
+  <p>All four rankings use <strong>LLM-judged scores</strong>. We also report strict scores for comparison.</p>
+  <dl class="ranking-rules">
+    <div><dt>Overall</dt><dd>Average of all five capability scores.</dd></div>
+    <div><dt>Auditory Perception</dt><dd>Correct answers divided by the total number of questions in this ranking.</dd></div>
+    <div><dt>Auditory Adaptive Reasoning</dt><dd>Average of reasoning accuracy and processing efficiency B-AUC.</dd></div>
+    <div><dt>Auditory Memory</dt><dd>Memory accuracy.</dd></div>
+  </dl>
+  <h3>Evaluation platform</h3>
+  <p>We use <a href="https://www.codabench.org/" target="_blank" rel="noopener">Codabench</a> to collect submissions, run the hidden test and generate the rankings. We will add the competition link and packaging instructions to the <a href="registration.html#submission">submission guide</a>.</p>
+</section></main></div>
+<footer><div><a class="footer-brand" href="index.html"><img src="assets/rail-2027.png" alt="" width="28" height="28">RAIL 2027</a><span>IEEE ASLI 2027 Challenge</span><nav aria-label="Footer"><a href="faq.html">Q&amp;A</a><a href="mailto:siyi.wang.4@student.unimelb.edu.au,jiaheng.dong@student.unimelb.edu.au">Contact us</a></nav></div></footer>
+</body></html>
