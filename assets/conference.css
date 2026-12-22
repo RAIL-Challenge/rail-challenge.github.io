@@ -118,6 +118,9 @@
 .portrait-frame{display:block;overflow:hidden;border-radius:5px}
 .conference-site .portrait-frame img{width:100%;height:100%;border-radius:0}
 .conference-site .portrait-frame,.conference-site .portrait-placeholder{width:68px;height:68px;flex-basis:68px}
+.contact-details{display:flex;flex-wrap:wrap;gap:14px 48px;margin-top:14px;font-style:normal}
+.contact-details div{min-width:0}
+.contact-details span{display:block;overflow-wrap:anywhere;color:var(--quiet);font:15px/1.5 var(--ui);user-select:all}
 .conference-site .references{font-size:16px;color:var(--quiet)}
 .conference-site .references h2{color:var(--ink)}
 .site-preview .hero-inner,.site-preview .affiliation-inner,.site-preview .sponsor-band-inner{width:calc(100% - 48px)}
@@ -173,6 +176,10 @@
  .conference-site .organizers{--cols:2;--gx:16px;row-gap:28px}
  .conference-site .portrait-frame,.conference-site .portrait-placeholder{width:62px;height:62px;flex-basis:62px}
  .conference-site .primary-nav a,.conference-site .nav-dropdown summary{font-size:16px}
+}
+@media(max-width:420px){
+ .conference-hero .hero-links{display:grid;grid-template-columns:max-content max-content;justify-content:start;gap:12px 20px}
+ .conference-hero .hero-links .button-link{grid-column:1/-1;justify-self:start}
 }
 @media(max-width:390px){
  .site-identity .wordmark img{width:40px;height:40px}
