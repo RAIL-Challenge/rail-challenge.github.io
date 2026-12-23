@@ -238,7 +238,7 @@
 .dataset .split-table :is(th,td){padding:12px}
 .dataset #challenge-data .table-scroll:has(.split-table){margin-bottom:12px}
 .dataset .fine-print{font-size:16px;color:var(--quiet);margin-top:12px}
-.dataset .fine-print+h3{margin:26px 0 8px}
+.dataset #challenge-data>h3{margin:26px 0 8px}
 .dataset .fine-print~p+p:not(.notice){margin-top:12px}
 .question-gallery{margin-top:24px}
 .question-row{display:flex;gap:16px;align-items:flex-start}
