@@ -13,8 +13,8 @@
   <link rel="icon" href="assets/rail-2027.png" type="image/png">
   <link rel="preload" href="assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site.css?v=cc7af63eac">
-  <link rel="stylesheet" href="assets/conference.css?v=12c47c3652">
-  <script src="assets/navigation.js?v=08a5d33941" defer></script>
+  <link rel="stylesheet" href="assets/conference.css?v=860ecd9d5d">
+  <script src="assets/navigation.js?v=fe760d14e0" defer></script>
 </head>
 <body class="conference-site detail-page registration">
 <a class="skip" href="#main">Skip to content</a>
@@ -25,11 +25,11 @@
   <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation">Menu <span aria-hidden="true">+</span></button>
   <nav id="main-navigation" class="primary-nav" aria-label="Main navigation"><a href="dataset.html">Dataset</a><a href="registration.html" aria-current="page">Participate</a><a href="timeline.html">Timeline</a><details class="nav-dropdown nav-leaderboards"><summary>Leaderboard</summary><div class="nav-dropdown-menu"><a href="leaderboard.html?board=overall" data-board-link="overall">Overall</a><a href="leaderboard.html?board=perception" data-board-link="perception">Auditory Perception</a><a href="leaderboard.html?board=reasoning" data-board-link="reasoning">Auditory Adaptive Reasoning</a><a href="leaderboard.html?board=memory" data-board-link="memory">Auditory Memory</a><a class="board-section-start" href="leaderboard.html#baseline">Baseline</a><a href="leaderboard.html#evaluation">Evaluation protocol</a></div></details><details class="nav-dropdown nav-organization"><summary>Organization</summary><div class="nav-dropdown-menu organization-menu"><a href="index.html#organizers">Organizers</a><a href="index.html#committee">Scientific Committee</a></div></details><a href="faq.html">Q&amp;A</a><a href="index.html#contact">Contact</a></nav>
 </div></header>
-<div class="conference-layout"><main id="main" class="content"><header class="page-heading"><h1>How to participate</h1><p class="lead">Enter one system for all four leaderboards. It should answer questions about speech, music and environmental sounds.</p></header>
+<div class="conference-layout"><main id="main" class="content"><header class="page-heading"><h1>How to participate</h1><p class="lead">Submit one system for all four leaderboards. It must answer questions about speech, music and environmental sounds across all five capabilities.</p></header>
 <section id="eoi" class="signup" aria-labelledby="eoi-heading">
   <h2 id="eoi-heading">Register your interest</h2>
-  <p id="eoi-description"><strong>Team registration is not yet open.</strong> We expect it to open on <strong>1 February 2027</strong>.</p>
-  <p>This optional expression of interest (EOI) is for email updates only, including the registration link and key dates.</p>
+  <p id="eoi-description"><strong>Team registration is planned for 1 February 2027.</strong></p>
+  <p>This optional expression of interest (EOI) is for email updates only. Sign up to receive the team registration link, release announcements and submission reminders.</p>
   <form class="eoi-form" method="post" action="https://docs.google.com/forms/d/e/1FAIpQLSc_7mpsh3g8OtSiRWDIrJhn9detbqWFrQIn1ZfK2JQrY_es5A/formResponse?embedded=true">
     <div class="eoi-fields">
       <label>Email address<input type="email" name="emailAddress" maxlength="254" autocomplete="email" placeholder="Your email address" required></label>
@@ -43,26 +43,26 @@
     <iframe title="Google Forms submission result" name="eoi-receipt" referrerpolicy="no-referrer"></iframe>
     <div class="eoi-controls"><button type="button">Back to form</button><a href="https://docs.google.com/forms/d/e/1FAIpQLSc_7mpsh3g8OtSiRWDIrJhn9detbqWFrQIn1ZfK2JQrY_es5A/viewform" target="_blank" rel="noopener noreferrer">Open Google Form ↗</a></div>
   </div>
-  <p class="fine-print"><strong>You must still register your team to participate in the challenge.</strong></p>
+  <p class="fine-print"><strong>All teams must register separately to compete.</strong></p>
   <script src="assets/interest.js?v=187374443c" defer></script>
 </section>
 <section id="steps" class="guide-steps">
   <h2>From registration to results</h2>
-  <p>We welcome students, researchers, industry teams and independent participants worldwide. The same rules apply to everyone. Only registered teams with a valid, evaluated submission appear on the leaderboards.</p>
+  <p>We welcome students, researchers, industry teams and independent participants worldwide. All teams follow the same rules. Only registered teams with a valid, evaluated submission appear on the leaderboards.</p>
   <ol>
-    <li><div><h3>Register your team</h3><p>We’ll post the registration link here and email it to everyone on the updates list. Register once for all five capabilities.</p></div><span>1 February · expected</span></li>
-    <li><div><h3>Develop and validate</h3><p>Start with the <a href="leaderboard.html#baseline">Omni-R1 baseline</a> or another open-source audio-language model. RAIL does not provide a training set. Use any training data you have permission to use. The <a href="dataset.html#challenge-data">5,306 public RAIL questions</a> are for validation only. Exclude them and any duplicates from training and fine-tuning.</p></div><span>February – May</span></li>
-    <li id="submission"><div><h3>Submit your system</h3><p>Prepare <mark>one reproducible system and a short method description</mark> for Codabench. Include the model version, dependencies and inference instructions. Describe your training data sources and how you checked for overlap with the validation set.</p>
-    <p>We’ll publish the competition link, file formats, example package, compute limits and exact closing time before submissions open.</p></div><span>17 May · planned</span></li>
-    <li><div><h3>Check the rankings</h3><p>We’ll publish the <a href="leaderboard.html">results</a> after evaluating systems on 5,000 unseen questions. Teams preparing a challenge paper should check the <a href="timeline.html">paper deadlines</a>.</p></div><span>31 May · planned</span></li>
+    <li><div><h3>Register your team</h3><p>Register once for all four leaderboards. When registration opens, we will publish the link here and email it to subscribers.</p></div><span>1 February · planned</span></li>
+    <li><div><h3>Develop and validate</h3><p>Evaluate your model locally using the <a href="dataset.html#challenge-data">5,306 public RAIL questions</a>. They are for validation only. Do not use the validation set for training or fine-tuning. Teams provide their own training data. The <a href="leaderboard.html#baseline">Omni-R1 baseline</a> is optional.</p></div><span>February – May</span></li>
+    <li id="submission"><div><h3>Submit your system</h3><p>Submit <mark>one reproducible system and a short method description</mark> via Codabench. Include the model version, training data sources, dependencies and inference instructions.</p>
+    <p>Before submissions open, we will publish the Codabench link, accepted file formats, a sample submission, compute limits and the exact deadline and time zone on this page.</p></div><span>17 May · planned</span></li>
+    <li><div><h3>View your results</h3><p>We evaluate each system on 5,000 unseen questions. The <a href="leaderboard.html#results">results</a> include an Overall score and separate scores for Auditory Perception, Auditory Adaptive Reasoning and Auditory Memory.</p></div><span>31 May · planned</span></li>
   </ol>
 </section>
 <section id="papers">
   <h2>Challenge papers</h2>
-  <p>We encourage <strong>all participating teams</strong> to submit a system paper by <strong>17 June 2027</strong>. Describe your approach, the data you used and what your results reveal about the five capabilities.</p>
-  <p>We will invite the top three Overall teams and the winner of each joint leaderboard. We will also invite additional teams with distinctive approaches or particularly useful, reproducible findings. Each team receives one invitation even if it leads several rankings.</p>
-  <p>All papers, including invited papers, undergo independent single-blind review. The <a href="https://2027.ieeeasli.org/call-for-challenge-proposals/" target="_blank" rel="noopener">ASLI guidelines ↗</a> allow up to three pages of technical content. The organisers will submit an overview of the tasks, data, baseline and evaluation protocol.</p>
-  <p>Accepted papers will appear in IEEE Xplore as part of ASLI-C. A dedicated RAIL session requires at least six accepted challenge papers. If fewer are accepted, ASLI will present them in another session format.</p>
+  <p>We encourage <strong>all participating teams</strong> to submit a system paper by <strong>17 June 2027</strong>, regardless of rank or invitation status. Describe your approach, the data you used and what your results reveal about the five capabilities.</p>
+  <p>The top three Overall teams and the winners of the Perception, Adaptive Reasoning and Memory leaderboards will receive invitations. We will also invite additional teams whose methods or reproducible findings offer new insights into auditory intelligence.</p>
+  <p>All submissions, including invited papers, undergo single-blind peer review. Acceptance depends on the review outcome. The <a href="https://2027.ieeeasli.org/call-for-challenge-proposals/" target="_blank" rel="noopener">ASLI guidelines ↗</a> allow up to three pages of technical content.</p>
+  <p>Accepted papers will appear in IEEE Xplore as part of ASLI-C. The organisers will submit an overview paper covering the tasks, data, baseline and evaluation protocol.</p>
 </section></main></div>
 <footer><div><a class="footer-brand" href="index.html"><img src="assets/rail-2027.png" alt="" width="28" height="28">RAIL 2027</a><span>IEEE ASLI 2027 Challenge</span></div></footer>
 </body></html>

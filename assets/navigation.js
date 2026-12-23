@@ -59,6 +59,8 @@ window.addEventListener('pageshow', () => requestAnimationFrame(resetAnnouncemen
 const questionGroups = document.querySelector('.question-groups');
 if (questionGroups) {
   const rows = [...questionGroups.querySelectorAll('[data-ranking]')];
+  const results = document.querySelector('#results .table-scroll');
+  const tables = results.querySelectorAll('[data-results-board]');
   const legacy = { '1': 'reasoning', '2': 'memory', '3': 'perception', '4': 'overall' };
 
   function showBoard() {
@@ -71,6 +73,11 @@ if (questionGroups) {
       if (key === selected.dataset.ranking) item.setAttribute('aria-current', 'true');
       else item.removeAttribute('aria-current');
     });
+    tables.forEach(table => {
+      table.hidden = table.dataset.resultsBoard !== selected.dataset.ranking;
+    });
+    // Keep the ranking score in view on narrow screens after switching boards.
+    results.scrollLeft = 0;
     const title = name + ' results';
     document.getElementById('board-title').textContent = title;
     document.title = name + ' · Leaderboard | RAIL 2027';

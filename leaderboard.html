@@ -13,8 +13,8 @@
   <link rel="icon" href="assets/rail-2027.png" type="image/png">
   <link rel="preload" href="assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site.css?v=cc7af63eac">
-  <link rel="stylesheet" href="assets/conference.css?v=12c47c3652">
-  <script src="assets/navigation.js?v=08a5d33941" defer></script>
+  <link rel="stylesheet" href="assets/conference.css?v=860ecd9d5d">
+  <script src="assets/navigation.js?v=fe760d14e0" defer></script>
 </head>
 <body class="conference-site detail-page leaderboard">
 <a class="skip" href="#main">Skip to content</a>
@@ -31,13 +31,13 @@
     <a href="#baseline">Baseline <span aria-hidden="true">↓</span></a>
     <a href="#evaluation">Evaluation protocol <span aria-hidden="true">↓</span></a>
   </nav>
-  <p class="lead">One submission enters all four rankings. Results are planned for 31 May 2027.</p>
+  <p class="lead">One submission covers all four leaderboards. Results announcement — <strong>31 May 2027</strong> (planned).</p>
 </header>
 <section id="rankings">
   <h2>What each leaderboard measures</h2>
   <dl class="board-scopes"><div data-scope="overall"><dt>Overall</dt><dd>The Overall ranking measures one system across all five capabilities in speech, music and environmental audio. It covers all 5,000 unseen questions, including all seven areas of Acquired Knowledge.</dd></div><div data-scope="perception"><dt>Auditory Perception</dt><dd>Systems distinguish speech sounds, separate overlapping phonemes, understand speech in noise, judge pitch and rhythm, and locate sounds. In Mechanical Knowledge, systems identify machines, detect abnormal operation and infer a device’s function from its sound.</dd></div><div data-scope="reasoning"><dt>Auditory Adaptive Reasoning</dt><dd>Systems infer patterns across clips, apply rules in sequence and solve quantitative problems from audio. On simpler tasks such as recognising a spoken digit or matching a speaker, the ranking rewards correct answers with fewer reasoning tokens.</dd></div><div data-scope="memory"><dt>Auditory Memory</dt><dd>Six tasks test ordered recall, free recall, learned associations, details of connected speech, memory for sound patterns and working memory. For example, a system must track changes to a spoken shopping list and recall the final items.</dd></div></dl>
   <h2>Questions included in each ranking</h2>
-  <p id="coverage-guide">Each row shows which test questions count towards one ranking. <span class="coverage-key">A dash means that capability is excluded.</span> Select a row to view results.</p>
+  <p id="coverage-guide">Select a leaderboard to view its results. <span class="coverage-key">A dash indicates that the ranking excludes that capability.</span></p>
   <table class="question-groups" aria-describedby="coverage-guide">
     <caption class="sr-only">Questions included in each leaderboard</caption>
     <thead><tr><th scope="col">Leaderboard</th><th scope="col">Auditory processing</th><th scope="col">Acquired knowledge</th><th scope="col">Reasoning</th><th scope="col">Processing efficiency</th><th scope="col">Memory</th></tr></thead>
@@ -46,27 +46,45 @@
 </section>
 <section id="results" class="leaderboard-section" aria-labelledby="board-title">
   <h2 id="board-title" aria-live="polite">Overall results</h2>
-  <div class="table-scroll" tabindex="0" role="region" aria-label="Leaderboard results">
-    <table class="data-table results-table" aria-describedby="empty-description score-legend">
-      <caption class="sr-only">RAIL 2027 system scores</caption>
+  <div class="table-scroll" tabindex="0" role="region" aria-labelledby="board-title">
+    <table class="data-table results-table" data-results-board="overall" aria-describedby="empty-description score-legend">
+      <caption class="sr-only">RAIL 2027 Overall scores</caption>
       <colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup>
-      <thead><tr><th scope="col" rowspan="2">Rank</th><th scope="col" rowspan="2">Team</th><th scope="colgroup" colspan="2">Auditory processing</th><th scope="colgroup" colspan="2">Acquired knowledge</th><th scope="colgroup" colspan="2">Reasoning</th><th scope="colgroup" colspan="2">Processing efficiency</th><th scope="colgroup" colspan="2">Memory</th><th scope="colgroup" colspan="2">Overall</th></tr><tr><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th></tr></thead>
+      <thead><tr><th scope="col" rowspan="2">Rank</th><th scope="col" rowspan="2">Team</th><th scope="colgroup" colspan="2">Overall score</th><th scope="colgroup" colspan="2">Auditory processing</th><th scope="colgroup" colspan="2">Acquired knowledge</th><th scope="colgroup" colspan="2">Reasoning</th><th scope="colgroup" colspan="2">Processing efficiency</th><th scope="colgroup" colspan="2">Memory</th></tr><tr><th scope="col">Strict</th><th scope="col" aria-sort="descending">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <table class="data-table results-table" data-results-board="perception" aria-describedby="empty-description score-legend" hidden>
+      <caption class="sr-only">RAIL 2027 Auditory Perception scores</caption>
+      <colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup>
+      <thead><tr><th scope="col" rowspan="2">Rank</th><th scope="col" rowspan="2">Team</th><th scope="colgroup" colspan="2">Perception score</th><th scope="colgroup" colspan="2">Auditory processing</th><th scope="colgroup" colspan="2">Acquired knowledge</th><th scope="colgroup" colspan="2">Reasoning</th><th scope="colgroup" colspan="2">Processing efficiency</th><th scope="colgroup" colspan="2">Memory</th><th scope="colgroup" colspan="2">Overall</th></tr><tr><th scope="col">Strict</th><th scope="col" aria-sort="descending">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <table class="data-table results-table" data-results-board="reasoning" aria-describedby="empty-description score-legend" hidden>
+      <caption class="sr-only">RAIL 2027 Auditory Adaptive Reasoning scores</caption>
+      <colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup>
+      <thead><tr><th scope="col" rowspan="2">Rank</th><th scope="col" rowspan="2">Team</th><th scope="colgroup" colspan="2">Adaptive Reasoning score</th><th scope="colgroup" colspan="2">Auditory processing</th><th scope="colgroup" colspan="2">Acquired knowledge</th><th scope="colgroup" colspan="2">Reasoning</th><th scope="colgroup" colspan="2">Processing efficiency</th><th scope="colgroup" colspan="2">Memory</th><th scope="colgroup" colspan="2">Overall</th></tr><tr><th scope="col">Strict</th><th scope="col" aria-sort="descending">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <table class="data-table results-table" data-results-board="memory" aria-describedby="empty-description score-legend" hidden>
+      <caption class="sr-only">RAIL 2027 Auditory Memory scores</caption>
+      <colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup>
+      <thead><tr><th scope="col" rowspan="2">Rank</th><th scope="col" rowspan="2">Team</th><th scope="colgroup" colspan="2">Memory score</th><th scope="colgroup" colspan="2">Auditory processing</th><th scope="colgroup" colspan="2">Acquired knowledge</th><th scope="colgroup" colspan="2">Reasoning</th><th scope="colgroup" colspan="2">Processing efficiency</th><th scope="colgroup" colspan="2">Overall</th></tr><tr><th scope="col">Strict</th><th scope="col" aria-sort="descending">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th><th scope="col">Strict</th><th scope="col">Judged</th></tr></thead>
       <tbody></tbody>
     </table>
   </div>
   <p id="empty-description" class="empty-results">Results will appear here after evaluation.</p>
-  <p id="score-legend" class="fine-print">Each leaderboard shows all five capability scores. The selected ranking determines the order of teams.</p>
+  <p id="score-legend" class="fine-print">The highlighted <strong>Judged</strong> score determines rank. <strong>Strict</strong> scores are shown for comparison.</p>
 </section>
 <section id="baseline">
   <h2>Baseline</h2>
-  <p><a href="https://github.com/roudimit/Omni-R1" target="_blank" rel="noopener">Omni-R1 ↗</a> is the shared baseline for all four leaderboards. Teams may adapt it or use another open-source audio-language model.</p>
-  <p>We will release the RAIL baseline package on GitHub on <strong>1 February 2027</strong> and announce it here. It will include the checkpoint, prompts, inference scripts and example predictions. You can check your model now on the <a href="dataset.html#resources">public validation set</a>.</p>
+  <p><a href="https://github.com/roudimit/Omni-R1" target="_blank" rel="noopener">Omni-R1 ↗</a> is the shared baseline for all four leaderboards. The baseline is optional. Teams may also use other open-source audio-language models.</p>
+  <p>On <strong>1 February 2027</strong>, we will publish the RAIL baseline package on GitHub, including the checkpoint, prompts, inference scripts and example predictions. The <a href="dataset.html#resources">public validation set</a> is available now.</p>
 </section>
 <section id="evaluation">
   <h2 id="protocol">Evaluation protocol</h2>
-  <p>Each team submits one system for <strong>5,000 unseen questions</strong>, with 1,000 per capability. The 5,306 public questions are for validation only and do not count towards rankings. See the <a href="dataset.html#examples">sample questions</a>.</p>
+  <p>We evaluate each system on <strong>5,000 unseen questions</strong>, with 1,000 per capability. The 5,306 <a href="dataset.html#examples">public questions</a> are for validation only and do not count towards rankings.</p>
   <h3>How we judge answers</h3>
-  <p><strong>Strict scoring</strong> checks whether an answer exactly matches an accepted reference variant. <strong>LLM judging</strong> checks whether it has the same meaning as the reference. The proposed judges are GPT-5.4, Claude Sonnet 5.5, and Gemini 3.8 Flash. They assess each answer independently. At least two must agree that it is correct.</p>
+  <p><strong>Strict scoring</strong> requires an exact match with an accepted reference answer. For <strong>LLM judging</strong>, GPT-5.4, Claude Sonnet 5.5 and Gemini 3.8 Flash independently assess whether the response has the same meaning as the reference answer. A response counts as correct if at least two judges mark it correct.</p>
   <h3>How we score each capability</h3>
   <p>For auditory processing, acquired knowledge, reasoning, and memory, we report <strong>accuracy</strong>, the proportion of questions answered correctly.</p>
   <p>For each budget from 0 to 50 reasoning tokens, we calculate the proportion of all processing efficiency questions answered correctly within that budget. The <strong>budgeted area under the accuracy curve (B-AUC)</strong> is the area under this curve divided by 50, so correct answers that use fewer reasoning tokens earn more credit.</p>
@@ -75,12 +93,12 @@
   <p>All four rankings use <strong>LLM-judged scores</strong>. We also report strict scores for comparison.</p>
   <dl class="ranking-rules">
     <div><dt>Overall</dt><dd>Average of all five capability scores.</dd></div>
-    <div><dt>Auditory Perception</dt><dd>Correct answers divided by the total number of questions in this ranking.</dd></div>
+    <div><dt>Auditory Perception</dt><dd>Correct answers across Auditory Processing and Mechanical Knowledge divided by the total number of questions in both groups.</dd></div>
     <div><dt>Auditory Adaptive Reasoning</dt><dd>Average of reasoning accuracy and processing efficiency B-AUC.</dd></div>
     <div><dt>Auditory Memory</dt><dd>Memory accuracy.</dd></div>
   </dl>
   <h3>Evaluation platform</h3>
-  <p>We use <a href="https://www.codabench.org/" target="_blank" rel="noopener">Codabench</a> to collect submissions, evaluate systems on the unseen test set and generate the rankings. We will add the competition link and packaging instructions to the <a href="registration.html#submission">submission guide</a>.</p>
+  <p>We use <a href="https://www.codabench.org/" target="_blank" rel="noopener">Codabench</a> to collect submissions, evaluate systems on the unseen test set and generate the rankings. See the <a href="registration.html#submission">submission guide</a> for requirements and deadlines.</p>
 </section></main></div>
 <footer><div><a class="footer-brand" href="index.html"><img src="assets/rail-2027.png" alt="" width="28" height="28">RAIL 2027</a><span>IEEE ASLI 2027 Challenge</span></div></footer>
 </body></html>

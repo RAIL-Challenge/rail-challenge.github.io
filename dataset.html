@@ -13,8 +13,8 @@
   <link rel="icon" href="assets/rail-2027.png" type="image/png">
   <link rel="preload" href="assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site.css?v=cc7af63eac">
-  <link rel="stylesheet" href="assets/conference.css?v=12c47c3652">
-  <script src="assets/navigation.js?v=08a5d33941" defer></script>
+  <link rel="stylesheet" href="assets/conference.css?v=860ecd9d5d">
+  <script src="assets/navigation.js?v=fe760d14e0" defer></script>
 </head>
 <body class="conference-site detail-page dataset">
 <a class="skip" href="#main">Skip to content</a>
@@ -31,6 +31,7 @@
 <section class="editorial-section" id="challenge-data">
   <h2>Challenge data</h2>
   <p>The original RAIL benchmark contains <strong>5,306 public questions</strong> across 32 subcapabilities. The RAIL 2027 test set will contain <strong>5,000 unseen questions</strong>, with 1,000 for each of the five capabilities.</p>
+  <p>We use similar methods to construct the validation and test questions. Both sets combine real recordings and synthetic audio, with a similar mix of speech, music and environmental sounds.</p>
   <div class="table-scroll" tabindex="0" role="region" aria-label="Challenge data by capability">
     <table class="data-table split-table">
       <caption class="sr-only">Joint leaderboards, subcapabilities, validation and unseen test questions</caption>
@@ -39,11 +40,11 @@
       <tfoot><tr><th scope="row" colspan="2">Total</th><td>32</td><td>5,306</td><td>5,000</td></tr></tfoot>
     </table>
   </div><p class="fine-print">Counts cover each full capability. The <a href="leaderboard.html#rankings">Overall leaderboard</a> uses all 5,000 unseen questions.</p>
-  <h3>Using the public data</h3>
-  <p>The <code>test</code> split on Hugging Face is the original benchmark. For RAIL 2027, all 5,306 questions form the <strong>validation set</strong>. You can download it without registering and use it to check your system locally. <strong>Do not use these examples for training or fine-tuning.</strong></p>
+  <h3>Validation set</h3>
+  <p>All 5,306 public RAIL questions are available for local validation without registration. The original benchmark uses the split name <code>test</code> on Hugging Face. For RAIL 2027, the entire public benchmark serves as the <strong>validation set</strong>, regardless of the split name in your data loader.</p>
   <h3>Training data</h3>
-  <p>RAIL does not provide a training set. You may use any data you have permission to use, including public, proprietary or self-generated data. Your training data must not overlap with the validation or test set. Remove duplicates even if they come from another source. Report your data sources and overlap checks in your method description.</p>
-  <p class="notice"><strong>Start now with the <a href="#resources">validation set</a>.</strong> The evaluation tools, usage examples and <a href="leaderboard.html#baseline">Omni-R1 baseline</a> are scheduled for 1 February 2027. <a href="registration.html#eoi">See registration updates</a>.</p>
+  <p>RAIL does not provide a training set. Teams may use any data they have permission to use, including public, proprietary and self-generated data. <strong>Do not use the validation set for training or fine-tuning.</strong> List your training data sources in your method description.</p>
+  <p class="notice"><strong>Start now with the <a href="#resources">validation set</a>.</strong> The evaluation tools, usage examples and <a href="leaderboard.html#baseline">Omni-R1 baseline</a> are scheduled for 1 February 2027. <a href="registration.html#eoi">Sign up for email updates</a>.</p>
   <nav id="resources" class="dataset-links" aria-label="Data resources">
     <a href="https://huggingface.co/datasets/AIMS-RAIL/RAIL" target="_blank" rel="noopener">Hugging Face dataset ↗</a>
     <a href="https://github.com/AIMS-RAIL/RAIL" target="_blank" rel="noopener">GitHub ↗</a>

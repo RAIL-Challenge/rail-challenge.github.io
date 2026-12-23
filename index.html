@@ -13,8 +13,8 @@
   <link rel="icon" href="assets/rail-2027.png" type="image/png">
   <link rel="preload" href="assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site.css?v=cc7af63eac">
-  <link rel="stylesheet" href="assets/conference.css?v=12c47c3652">
-  <script src="assets/navigation.js?v=08a5d33941" defer></script>
+  <link rel="stylesheet" href="assets/conference.css?v=860ecd9d5d">
+  <script src="assets/navigation.js?v=fe760d14e0" defer></script>
 </head>
 <body class="conference-site home-page home">
 <a class="skip" href="#main">Skip to content</a>
@@ -39,22 +39,22 @@
 <div class="opening-grid">
 <section id="announcements" class="announcements">
   <h2 id="updates-heading">Challenge updates</h2>
-  <div class="announcement-feed" data-announcement-feed role="region" aria-labelledby="updates-heading" aria-describedby="updates-scroll-hint" tabindex="0"><ol class="announcement-list"><li class="announcement" id="update-challenge-status"><div class="announcement-meta"><time datetime="2026-12-22">22 Dec 2026</time><span class="entry-label">Challenge news</span></div><h3>RAIL 2027 accepted at IEEE ASLI</h3><p>The Auditory Intelligence Challenge opens on 1 February 2027. Register your interest to receive the team registration link and release announcements.</p><a href="registration.html#eoi">Participation guide</a></li><li class="announcement" id="update-neurage-sponsorship"><div class="announcement-meta"><time datetime="2026-11-26">26 Nov 2026</time><span class="entry-label">Awards</span></div><h3>Neurage confirms sponsorship</h3><p>The company will support cash prizes for RAIL 2027.</p><a href="#awards">Awards and recognition</a></li><li class="announcement" id="update-development-release"><div class="announcement-meta"><time datetime="2026-11-22">22 Nov 2026</time><span class="entry-label">Upcoming release</span></div><h3>Validation set &amp; baseline</h3><p>The 5,306 public RAIL questions are available now for validation only. The Omni-R1 baseline is scheduled for 1 February 2027.</p><a href="dataset.html">Explore the data</a></li></ol></div>
+  <div class="announcement-feed" data-announcement-feed role="region" aria-labelledby="updates-heading" aria-describedby="updates-scroll-hint" tabindex="0"><ol class="announcement-list"><li class="announcement" id="update-challenge-status"><div class="announcement-meta"><time datetime="2026-12-22">22 Dec 2026</time><span class="entry-label">Challenge news</span></div><h3>RAIL 2027 accepted at IEEE ASLI</h3><p>The Auditory Intelligence Challenge opens on 1 February 2027. Sign up for email updates to receive the team registration link and release announcements.</p><a href="registration.html#eoi">Participation guide</a></li><li class="announcement" id="update-neurage-sponsorship"><div class="announcement-meta"><time datetime="2026-11-26">26 Nov 2026</time><span class="entry-label">Awards</span></div><h3>Neurage confirms sponsorship</h3><p>Neurage will provide cash prizes for RAIL 2027.</p><a href="#awards">Awards and recognition</a></li><li class="announcement" id="update-development-release"><div class="announcement-meta"><time datetime="2026-11-22">22 Nov 2026</time><span class="entry-label">Upcoming release</span></div><h3>Validation set &amp; baseline</h3><p>The 5,306 public RAIL questions are available now for validation only. The Omni-R1 baseline is scheduled for 1 February 2027.</p><a href="dataset.html">Explore the data</a></li></ol></div>
   <p id="updates-scroll-hint" class="updates-scroll-hint">Newest first · Scroll to view earlier updates</p>
 </section>
 <section id="timeline" class="dates-panel">
   <h2>Important dates</h2>
   <p class="schedule-note entry-label">2027 · RAIL and IEEE ASLI</p>
-  <table class="dates-table"><caption class="sr-only">Challenge schedule for 2027</caption><tbody><tr><th scope="row">1 February</th><td>Challenge opens · Omni-R1 baseline release</td></tr><tr><th scope="row">17 May <span class="date-status">(planned)</span></th><td>Final system submissions</td></tr><tr><th scope="row">31 May <span class="date-status">(planned)</span></th><td>Results &amp; rankings</td></tr><tr><th scope="row">17 June</th><td>Challenge papers due</td></tr><tr><th scope="row">28 July</th><td>Paper decisions</td></tr><tr><th scope="row">29 September</th><td>Challenge author registration deadline</td></tr><tr><th scope="row">29 November – 4 December</th><td>IEEE ASLI · Singapore</td></tr></tbody></table>
+  <table class="dates-table"><caption class="sr-only">Challenge schedule for 2027</caption><tbody><tr><th scope="row">1 February</th><td>Challenge opens · Omni-R1 baseline release</td></tr><tr><th scope="row">17 May <span class="date-status">(planned)</span></th><td>Final system submission deadline</td></tr><tr><th scope="row">31 May <span class="date-status">(planned)</span></th><td>Results announcement</td></tr><tr><th scope="row">17 June</th><td>Challenge papers due</td></tr><tr><th scope="row">28 July</th><td>Notification of paper acceptance</td></tr><tr><th scope="row">29 September</th><td>Challenge author registration deadline</td></tr><tr><th scope="row">29 November – 4 December</th><td>IEEE ASLI · Singapore</td></tr></tbody></table>
   <p class="fine-print">See the <a href="https://2027.ieeeasli.org/important-dates/">ASLI calendar</a> for conference deadlines.</p>
   <a class="section-link" href="timeline.html">Full timeline</a>
 </section>
 </div>
 <section id="overview">
   <h2>Why cognition-grounded auditory intelligence?</h2>
-  <p>Imagine walking into a busy café. Cups clatter, espresso machines hiss, conversations overlap, and music plays in the background. We make sense of this scene by separating a speaker’s voice from the surrounding noise, inferring who is speaking to whom and why, and connecting familiar voices and sounds to earlier experiences. The coordinated use of <mark>auditory perception, reasoning, and memory</mark> enables us to understand and respond flexibly to complex auditory environments.</p>
-  <p>A large audio-language model (LALM) might transcribe every word a customer says yet lose track of the final order after several changes. A transcription score alone would miss that difficulty. Drawing on the Cattell–Horn–Carroll (CHC) theory of cognitive abilities <a href="#ref-1" aria-label="Reference 1">[1]</a>, the RAIL benchmark <a href="#ref-2" aria-label="Reference 2">[2]</a> groups tasks by the capabilities they require. In the original study of 26 models, auditory processing was a particular weakness. This approach helps researchers identify which capabilities need better training data, learning objectives or evaluation methods.</p>
-  <p>RAIL 2027 brings together researchers at the <mark>intersection of audio AI, machine learning, and cognitive science</mark> to develop models that combine these abilities. Teams submit <mark>one reproducible system covering all five RAIL capabilities</mark> across speech, music, and environmental sounds. We welcome innovations in model architectures, training strategies, data curation and inference.</p>
+  <p>In a busy café, a barista must distinguish a customer’s voice from the hiss of the espresso machine, follow a change to the order and remember which drink belongs to whom. This everyday task draws on <mark>auditory perception, reasoning and memory</mark>.</p>
+  <p>A large audio-language model (LALM) might transcribe every word a customer says yet lose track of the final order after several changes. A transcription score alone would miss that difficulty. Drawing on the Cattell–Horn–Carroll (CHC) theory of cognitive abilities <a href="#ref-1" aria-label="Reference 1">[1]</a>, the RAIL benchmark <a href="#ref-2" aria-label="Reference 2">[2]</a> groups tasks by the capabilities they require. In the original study of 26 models, auditory processing was a particular weakness. The challenge builds on these findings to test whether gains in one capability transfer to others and how reasoning length affects accuracy.</p>
+  <p>RAIL 2027 brings together researchers at the <mark>intersection of audio AI, machine learning, and cognitive science</mark> to study how models combine these abilities. Teams submit <mark>one reproducible system covering all five RAIL capabilities</mark> across speech, music, and environmental sounds. We welcome innovations in model architectures, training strategies, data curation and inference.</p>
   <nav class="benchmark-links" aria-label="RAIL benchmark resources">
     <a href="https://github.com/AIMS-RAIL/RAIL" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
     <a href="https://aims-rail.github.io/RAIL/" target="_blank" rel="noopener">Project website <span aria-hidden="true">↗</span></a>
@@ -62,8 +62,8 @@
 </section>
 <section id="eoi" class="signup" aria-labelledby="eoi-heading">
   <h2 id="eoi-heading">Register your interest</h2>
-  <p id="eoi-description"><strong>Team registration is not yet open.</strong> We expect it to open on <strong>1 February 2027</strong>.</p>
-  <p>This optional expression of interest (EOI) is for email updates only, including the registration link and key dates.</p>
+  <p id="eoi-description"><strong>Team registration is planned for 1 February 2027.</strong></p>
+  <p>This optional expression of interest (EOI) is for email updates only. Sign up to receive the team registration link, release announcements and submission reminders.</p>
   <form class="eoi-form" method="post" action="https://docs.google.com/forms/d/e/1FAIpQLSc_7mpsh3g8OtSiRWDIrJhn9detbqWFrQIn1ZfK2JQrY_es5A/formResponse?embedded=true">
     <div class="eoi-fields">
       <label>Email address<input type="email" name="emailAddress" maxlength="254" autocomplete="email" placeholder="Your email address" required></label>
@@ -77,7 +77,7 @@
     <iframe title="Google Forms submission result" name="eoi-receipt" referrerpolicy="no-referrer"></iframe>
     <div class="eoi-controls"><button type="button">Back to form</button><a href="https://docs.google.com/forms/d/e/1FAIpQLSc_7mpsh3g8OtSiRWDIrJhn9detbqWFrQIn1ZfK2JQrY_es5A/viewform" target="_blank" rel="noopener noreferrer">Open Google Form ↗</a></div>
   </div>
-  <p class="fine-print"><strong>You must still register your team to participate in the challenge.</strong></p>
+  <p class="fine-print"><strong>All teams must register separately to compete.</strong></p>
   <script src="assets/interest.js?v=187374443c" defer></script>
 </section>
 <section id="capabilities">
@@ -89,8 +89,8 @@
   </figure>
   <h3>What does each capability measure?</h3>
   <dl class="capability-summary">
-    <div><dt>Fluid reasoning</dt><dd>Infer patterns, apply rules in sequence and solve quantitative problems using audio.</dd></div>
-    <div><dt>Memory</dt><dd>Retain, update and retrieve spoken information, learned associations and sound patterns.</dd></div>
+    <div><dt>Reasoning</dt><dd>Infer patterns, apply rules in sequence and solve quantitative problems using audio.</dd></div>
+    <div><dt>Auditory memory</dt><dd>Retain, update and retrieve spoken information, learned associations and sound patterns.</dd></div>
     <div><dt>Auditory processing</dt><dd>Distinguish speech sounds, understand speech in noise, judge musical features and locate sound sources.</dd></div>
     <div><dt>Processing efficiency</dt><dd>Answer routine listening questions accurately with fewer reasoning tokens.</dd></div>
     <div><dt>Acquired knowledge</dt><dd>Use auditory cues to access learned facts and interpret language, cultural references and machine sounds.</dd></div>
@@ -99,21 +99,21 @@
 <section id="tracks">
   <h2>Challenge &amp; Leaderboards</h2>
   <p>All teams enter one track, <strong>Cognition-Grounded Auditory Intelligence</strong>. Each evaluated system appears on all four leaderboards.</p>
-  <ul class="track-list"><li><a href="leaderboard.html?board=overall#rankings">Overall<span aria-hidden="true">↗</span></a><span class="track-status">All five capabilities</span></li><li><a href="leaderboard.html?board=perception#rankings">Perception<span aria-hidden="true">↗</span></a><span class="track-status">All Auditory Processing questions + Mechanical Knowledge only</span></li><li><a href="leaderboard.html?board=reasoning#rankings">Reasoning<span aria-hidden="true">↗</span></a><span class="track-status">Reasoning + processing efficiency</span></li><li><a href="leaderboard.html?board=memory#rankings">Memory<span aria-hidden="true">↗</span></a><span class="track-status">All memory questions</span></li></ul>
+  <ul class="track-list"><li><a href="leaderboard.html?board=overall#rankings">Overall<span aria-hidden="true">↗</span></a><span class="track-status">All five capabilities</span></li><li><a href="leaderboard.html?board=perception#rankings">Perception<span aria-hidden="true">↗</span></a><span class="track-status">Auditory processing and Mechanical Knowledge only</span></li><li><a href="leaderboard.html?board=reasoning#rankings">Adaptive Reasoning<span aria-hidden="true">↗</span></a><span class="track-status">Reasoning and processing efficiency</span></li><li><a href="leaderboard.html?board=memory#rankings">Memory<span aria-hidden="true">↗</span></a><span class="track-status">All memory questions</span></li></ul>
 </section>
 <section id="baseline-evaluation">
   <h2>Baseline and evaluation</h2>
-  <p>The <a href="dataset.html#resources">5,306 public RAIL questions</a> are <mark>for validation only</mark>. Teams supply their own training data and must exclude all validation examples. We will release the <a href="leaderboard.html#baseline">Omni-R1 baseline</a> and scoring instructions on 1 February 2027.</p>
+  <p>The <a href="dataset.html#resources">5,306 public RAIL questions</a> are <mark>for validation only</mark>. Teams provide their own training data and must not use the validation set for training or fine-tuning. The <a href="leaderboard.html#baseline">Omni-R1 baseline</a> and evaluation tools are scheduled for release on 1 February 2027.</p>
   <p>Rankings use <mark>5,000 unseen questions</mark>. Each capability carries equal weight in the Overall score. See the <a href="leaderboard.html#evaluation">evaluation protocol</a> for details.</p>
 </section>
 <section id="participation">
   <h2>Participation</h2>
-  <p>Students, researchers, industry practitioners and independent teams worldwide are welcome. Follow the <a href="registration.html#steps">participation guide</a> to register your team and prepare a reproducible submission.</p>
+  <p>Students, researchers, industry practitioners and independent teams worldwide are welcome. See <a href="registration.html#steps">how to participate</a> for registration and submission requirements.</p>
 </section>
 <section id="awards">
   <h2>Awards and research outcomes</h2>
-  <p>The top three teams on the Overall leaderboard and the top team on each joint-capability leaderboard will receive certificates at ASLI 2027 and invitations to submit system papers. Neurage has confirmed its sponsorship of cash prizes for the challenge.</p>
-  <p>We encourage all participating teams to submit <a href="registration.html#papers">system papers</a>. The organisers’ overview paper will examine which capabilities improved and whether those gains transfer across tasks.</p>
+  <p>The top three teams on the Overall leaderboard and the winners of the Perception, Adaptive Reasoning and Memory leaderboards will receive certificates at ASLI 2027 and invitations to submit system papers. Neurage sponsors the challenge’s cash prizes.</p>
+  <p>We encourage all participating teams to submit a <a href="registration.html#papers">system paper</a>, regardless of rank. The organisers’ overview paper will examine which capabilities improved and whether those gains transfer across tasks.</p>
 </section>
 <section id="organizers">
   <h2>Organizers</h2>
