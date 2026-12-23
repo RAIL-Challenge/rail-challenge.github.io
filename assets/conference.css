@@ -117,6 +117,13 @@
 @media(max-width:840px){.conference-site .organizers{--cols:3}}
 .portrait-frame{display:block;overflow:hidden;border-radius:5px}
 .conference-site .portrait-frame img{width:100%;height:100%;border-radius:0}
+/* Blend the 5px of headroom above this tightly cropped square portrait. */
+.portrait-frame img[src$="/yan-gao-v3.jpg"]{
+ background:
+  radial-gradient(ellipse 15% 4px at 53% 5px,transparent 60%,#d6bca2 100%,transparent 150%),
+  linear-gradient(to bottom,#d6bca2,transparent 4px),
+  url("organizers/yan-gao-v3.jpg") center top/100% 750% no-repeat;
+}
 .conference-site .portrait-frame,.conference-site .portrait-placeholder{width:68px;height:68px;flex-basis:68px}
 .contact-details{display:flex;flex-wrap:wrap;gap:14px 48px;margin-top:14px;font-style:normal}
 .contact-details div{min-width:0}
