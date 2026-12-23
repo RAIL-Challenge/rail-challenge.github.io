@@ -25,7 +25,7 @@
   <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation">Menu <span aria-hidden="true">+</span></button>
   <nav id="main-navigation" class="primary-nav" aria-label="Main navigation"><a href="dataset.html">Dataset</a><a href="registration.html" aria-current="page">Participate</a><a href="timeline.html">Timeline</a><details class="nav-dropdown nav-leaderboards"><summary>Leaderboard</summary><div class="nav-dropdown-menu"><a href="leaderboard.html?board=overall" data-board-link="overall">Overall</a><a href="leaderboard.html?board=perception" data-board-link="perception">Auditory Perception</a><a href="leaderboard.html?board=reasoning" data-board-link="reasoning">Auditory Adaptive Reasoning</a><a href="leaderboard.html?board=memory" data-board-link="memory">Auditory Memory</a><a class="board-section-start" href="leaderboard.html#baseline">Baseline</a><a href="leaderboard.html#evaluation">Evaluation protocol</a></div></details><details class="nav-dropdown nav-organization"><summary>Organization</summary><div class="nav-dropdown-menu organization-menu"><a href="index.html#organizers">Organizers</a><a href="index.html#committee">Scientific Committee</a></div></details><a href="faq.html">Q&amp;A</a><a href="index.html#contact">Contact</a></nav>
 </div></header>
-<div class="conference-layout"><main id="main" class="content"><header class="page-heading"><h1>How to participate</h1><p class="lead">Submit one system for all four leaderboards. It must answer questions about speech, music and environmental sounds across all five capabilities.</p></header>
+<div class="conference-layout"><main id="main" class="content"><header class="page-heading"><h1>How to participate</h1><p class="lead">Submit one system for all four leaderboards. Review <a href="#model-eligibility">model eligibility</a> and the <a href="#steps">steps to enter</a>.</p></header>
 <section id="eoi" class="signup" aria-labelledby="eoi-heading">
   <h2 id="eoi-heading">Register your interest</h2>
   <p id="eoi-description"><strong>Team registration is planned for 1 February 2027.</strong></p>
@@ -46,13 +46,24 @@
   <p class="fine-print"><strong>All teams must register separately to compete.</strong></p>
   <script src="assets/interest.js?v=187374443c" defer></script>
 </section>
+<section id="model-eligibility">
+  <h2>Model eligibility</h2>
+  <p>Teams may use <strong>open-source, closed-source and API-based models</strong>. Each team submits <mark>one system covering all five RAIL capabilities</mark>. It must answer questions about speech, music and environmental sounds without human intervention.</p>
+  <dl class="capability-summary">
+    <div><dt>Agents and ensembles</dt><dd>You may use a single agent, a multi-agent framework or a model ensemble. Your system can call tools, combine models in a pipeline or automatically route questions to specialist models.</dd></div>
+    <div><dt>Model adaptation</dt><dd>You may use full fine-tuning, parameter-efficient methods such as LoRA, reinforcement learning or knowledge distillation.</dd></div>
+    <div><dt>Training-free methods</dt><dd>Prompt engineering, in-context learning, retrieval-augmented generation (RAG) and inference-time reasoning are also eligible.</dd></div>
+    <div><dt>Training data</dt><dd>Teams supply their own training data and may use any data they have permission to use. The <a href="dataset.html#challenge-data">5,306 public RAIL questions</a> are for <strong>validation only</strong>. Do not use them for training or fine-tuning.</dd></div>
+  </dl>
+  <p class="notice">We will announce any <strong>model size limits</strong> and explain how we will evaluate <strong>closed-source and API-based models</strong> in a future update.</p>
+</section>
 <section id="steps" class="guide-steps">
   <h2>From registration to results</h2>
   <p>We welcome students, researchers, industry teams and independent participants worldwide. All teams follow the same rules. Only registered teams with a valid, evaluated submission appear on the leaderboards.</p>
   <ol>
     <li><div><h3>Register your team</h3><p>Register once for all four leaderboards. When registration opens, we will publish the link here and email it to subscribers.</p></div><span>1 February · planned</span></li>
-    <li><div><h3>Develop and validate</h3><p>Evaluate your model locally using the <a href="dataset.html#challenge-data">5,306 public RAIL questions</a>. They are for validation only. Do not use the validation set for training or fine-tuning. Teams provide their own training data. The <a href="leaderboard.html#baseline">Omni-R1 baseline</a> is optional.</p></div><span>February – May</span></li>
-    <li id="submission"><div><h3>Submit your system</h3><p>Submit <mark>one reproducible system and a short method description</mark> via Codabench. Include the model version, training data sources, dependencies and inference instructions.</p>
+    <li><div><h3>Develop and validate</h3><p>Test your system on the <a href="dataset.html#resources">public validation set</a>. The <a href="leaderboard.html#baseline">Omni-R1 baseline</a> is optional.</p></div><span>February – May</span></li>
+    <li id="submission"><div><h3>Submit your system</h3><p>Submit <mark>one reproducible system and a short method description</mark> via Codabench. Describe how the components work together. Include model versions, training data sources, adaptation methods, dependencies and inference instructions.</p>
     <p>Before submissions open, we will publish the Codabench link, accepted file formats, a sample submission, compute limits and the exact deadline and time zone on this page.</p></div><span>17 May · planned</span></li>
     <li><div><h3>View your results</h3><p>We evaluate each system on 5,000 unseen questions. The <a href="leaderboard.html#results">results</a> include an Overall score and separate scores for Auditory Perception, Auditory Adaptive Reasoning and Auditory Memory.</p></div><span>31 May · planned</span></li>
   </ol>
