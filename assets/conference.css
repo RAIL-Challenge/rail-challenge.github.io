@@ -187,7 +187,12 @@
  .site-identity .asli-logo{padding-left:6px}
  .menu-toggle{padding-inline:8px}
 }
-@media(max-width:364px){.site-identity .wordmark span{display:none}.conference-hero .hero-links{gap:12px;flex-wrap:wrap}}
+@media(max-width:364px){
+ .site-identity .wordmark{font-size:19px;gap:5px}
+ .site-identity .asli-logo img{width:42px;height:42px}
+ .menu-toggle{padding-inline:6px}
+ .conference-hero .hero-links{gap:12px;flex-wrap:wrap}
+}
 /* Shared invitation and the single participation guide. */
 .signup{padding:28px 32px;background:#f5f1f9;border-left:4px solid var(--purple)}
 .eoi-controls{display:flex;align-items:center;flex-wrap:wrap;gap:16px 22px}
