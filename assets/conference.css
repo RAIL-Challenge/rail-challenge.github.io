@@ -70,9 +70,10 @@
 .sponsor-band h2::after{content:none}
 .sponsor-band ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));list-style:none;text-align:center;padding:0;margin:0}
 .sponsor-band li{padding:0;margin:0}
-.sponsor-band a{font:700 24px/1.3 var(--ui);color:var(--ink);text-decoration:none}
+.sponsor-band a{display:flex;align-items:center;justify-content:center;width:fit-content;max-width:100%;height:clamp(32px,10vw,46px);margin:auto;font:700 26px/1.3 var(--ui);color:var(--ink);text-decoration:none}
+.sponsor-band img{display:block;height:100%;width:auto;max-width:100%;object-fit:contain}
 .sponsor-band a:hover,.sponsor-band a:focus-visible{color:var(--purple);text-decoration:underline;text-underline-offset:.15em}
-.sponsor-band span{display:block;color:var(--quiet);margin-top:3px}
+.sponsor-band span{display:block;color:var(--quiet);margin-top:7px}
 .affiliation-inner>p{margin:0;font:700 12px/1.4 var(--ui);letter-spacing:.8px;text-transform:uppercase;color:var(--purple)}
 .affiliation-band{background:white;border-bottom:1px solid var(--line)}
 .affiliation-inner{display:grid;grid-template-columns:108px minmax(0,1fr);align-items:center;gap:24px;max-width:var(--shell);width:calc(100% - 64px);margin:auto;padding:18px 0;font:14px/1.4 var(--ui)}
